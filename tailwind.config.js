@@ -59,30 +59,32 @@ module.exports = {
   				'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
   				border: 'hsl(var(--sidebar-border))',
   				ring: 'hsl(var(--sidebar-ring))'
-  			}
+  			},
+        tcp: {
+          ivory: '#F6F2F1',
+          'pale-pink': '#EAD6D6',
+          'dusty-rose': '#CA9698',
+          mauve: '#BA928B',
+          golden: '#D8B46A',
+          'green-grey': '#7D989C',
+          slate: '#688288',
+          charcoal: '#2C2C2C',
+        }
   		},
   		fontFamily: {
-  			heading: ['var(--font-heading)'],
-  			body: ['var(--font-body)'],
-  			display: ['var(--font-display)'],
+  			heading: ['Playfair Display', 'Georgia', 'serif'],
+  			body: ['Montserrat', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+  			display: ['Cormorant SC', 'Georgia', 'serif'],
   			mono: ['var(--font-mono)']
   		},
   		keyframes: {
   			'accordion-down': {
-  				from: {
-  					height: '0'
-  				},
-  				to: {
-  					height: 'var(--radix-accordion-content-height)'
-  				}
+  				from: { height: '0' },
+  				to: { height: 'var(--radix-accordion-content-height)' }
   			},
   			'accordion-up': {
-  				from: {
-  					height: 'var(--radix-accordion-content-height)'
-  				},
-  				to: {
-  					height: '0'
-  				}
+  				from: { height: 'var(--radix-accordion-content-height)' },
+  				to: { height: '0' }
   			}
   		},
   		animation: {
