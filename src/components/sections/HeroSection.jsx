@@ -1,25 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
+import { ChevronDown } from 'lucide-react';
 
 export default function HeroSection() {
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
   const [scrollY, setScrollY] = useState(0);
   const sectionRef = useRef(null);
 
   useEffect(() => {
-    const handleMouse = (e) => {
-      const x = (e.clientX / window.innerWidth - 0.5) * 2;
-      const y = (e.clientY / window.innerHeight - 0.5) * 2;
-      setMousePos({ x, y });
-    };
     const handleScroll = () => setScrollY(window.scrollY);
-    window.addEventListener('mousemove', handleMouse);
     window.addEventListener('scroll', handleScroll);
-    return () => {
-      window.removeEventListener('mousemove', handleMouse);
-      window.removeEventListener('scroll', handleScroll);
-    };
+    return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   const scrollToAbout = () => {
@@ -33,68 +24,35 @@ export default function HeroSection() {
       className="relative w-full overflow-hidden"
       style={{ height: '100vh', minHeight: '600px' }}
     >
-      {/* Background image with parallax */}
+      {/* Background image with subtle parallax */}
       <div
         className="absolute inset-0"
-        style={{ transform: `translateY(${scrollY * 0.3}px)`, willChange: 'transform' }}
+        style={{ transform: `translateY(${scrollY * 0.2}px)`, willChange: 'transform' }}
       >
         <Image
-          src="https://media.base44.com/images/public/6a871fb90dda86953672a969/a434e2a41_generated_1e60e586.png"
-          alt="Minimalist creative studio at golden hour"
+          src="https://media.base44.com/images/public/6a871fb90dda86953672a969/9693a4e9a_generated_image.png"
+          alt="Editorial collage of creative work — art prints, design tablet, books, and coffee"
           className="w-full h-full"
           fittingType="fill"
         />
-        {/* Warm parchment overlay */}
-        <div
-          className="absolute inset-0"
-          style={{
-            background: 'linear-gradient(to bottom, rgba(246,242,241,0.3) 0%, rgba(246,242,241,0.55) 50%, rgba(246,242,241,0.85) 100%)',
-          }}
-        />
       </div>
 
-      {/* Marble noise texture overlay */}
-      <div className="absolute inset-0 pointer-events-none" style={{
-        backgroundImage: `radial-gradient(ellipse at 20% 30%, rgba(202, 150, 152, 0.12) 0%, transparent 50%),
-          radial-gradient(ellipse at 80% 70%, rgba(216, 180, 106, 0.08) 0%, transparent 50%)`,
-      }} />
-
-      {/* Peripheral meta-data — vertical text left */}
+      {/* Localized gradient behind the text only (left-center), preserving the photograph */}
       <div
-        className="absolute left-6 top-1/2 -translate-y-1/2 hidden lg:flex flex-col items-center gap-2"
-        style={{ writingMode: 'vertical-rl', textOrientation: 'mixed' }}
-      >
-        <span className="font-montserrat text-xs tracking-[0.3em] uppercase" style={{ color: '#CA9698', opacity: 0.6 }}>
-          Est. 2020
-        </span>
-        <span className="w-px h-12" style={{ backgroundColor: '#CA9698', opacity: 0.3 }} />
-        <span className="font-montserrat text-xs tracking-[0.25em]" style={{ color: '#BA928B', opacity: 0.5 }}>
-          40°42′N 74°00′W
-        </span>
-      </div>
-
-      {/* Peripheral meta-data — vertical text right */}
-      <div
-        className="absolute right-6 top-1/2 -translate-y-1/2 hidden lg:flex flex-col items-center gap-2"
-        style={{ writingMode: 'vertical-rl', textOrientation: 'mixed' }}
-      >
-        <span className="font-montserrat text-xs tracking-[0.3em] uppercase" style={{ color: '#688288', opacity: 0.5 }}>
-          Creative Strategy
-        </span>
-        <span className="w-px h-12" style={{ backgroundColor: '#688288', opacity: 0.25 }} />
-        <span className="font-montserrat text-xs tracking-[0.25em] uppercase" style={{ color: '#688288', opacity: 0.5 }}>
-          Digital Design
-        </span>
-      </div>
+        className="absolute inset-0 pointer-events-none"
+        style={{
+          background: 'linear-gradient(105deg, rgba(246,242,241,0.92) 0%, rgba(246,242,241,0.78) 32%, rgba(246,242,241,0.35) 52%, rgba(246,242,241,0) 68%)',
+        }}
+      />
 
       {/* Top navigation bar */}
-      <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-8 py-6 md:px-16">
+      <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-8 py-7 md:px-16 z-10">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <span className="font-display text-sm tracking-[0.3em] uppercase" style={{ color: '#688288' }}>
+          <span className="font-heading text-xl md:text-2xl tracking-wide" style={{ color: '#2C2C2C', letterSpacing: '0.02em' }}>
             The Creative Page
           </span>
         </motion.div>
@@ -102,14 +60,14 @@ export default function HeroSection() {
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="hidden md:flex items-center gap-8"
+          className="hidden md:flex items-center gap-10"
         >
           {['About', 'Services', 'Portfolio', 'Contact'].map((item) => (
             <button
               key={item}
               onClick={() => document.querySelector(`#${item.toLowerCase()}`)?.scrollIntoView({ behavior: 'smooth' })}
-              className="font-montserrat text-xs tracking-[0.2em] uppercase hover-underline transition-opacity hover:opacity-70"
-              style={{ color: '#688288' }}
+              className="font-montserrat text-sm tracking-[0.15em] uppercase hover-underline transition-opacity hover:opacity-70"
+              style={{ color: '#2C2C2C', fontWeight: 500 }}
             >
               {item}
             </button>
@@ -122,111 +80,115 @@ export default function HeroSection() {
         initial={{ scaleX: 0 }}
         animate={{ scaleX: 1 }}
         transition={{ duration: 1.5, delay: 0.5, ease: 'easeInOut' }}
-        className="absolute top-0 left-0 right-0 h-px origin-left"
-        style={{ backgroundColor: '#D8B46A', opacity: 0.6 }}
+        className="absolute top-0 left-0 right-0 h-px origin-left z-10"
+        style={{ backgroundColor: '#D8B46A', opacity: 0.7 }}
       />
 
-      {/* Center headline */}
-      <div
-        className="absolute inset-0 flex flex-col items-center justify-center text-center px-6"
-        style={{
-          transform: `translate(${mousePos.x * 8}px, ${mousePos.y * 6}px)`,
-          transition: 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
-        }}
-      >
-        {/* Eyebrow */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.6 }}
-          className="font-montserrat text-xs tracking-[0.4em] uppercase mb-6"
-          style={{ color: '#CA9698' }}
-        >
-          Lifestyle Creative Brand
-        </motion.p>
+      {/* Hero content — left aligned for confident hierarchy */}
+      <div className="absolute inset-0 flex items-center px-8 md:px-16 lg:px-24 z-10">
+        <div className="max-w-2xl">
+          {/* Eyebrow */}
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.6 }}
+            className="font-montserrat text-xs md:text-sm tracking-[0.35em] uppercase mb-6"
+            style={{ color: '#CA9698', fontWeight: 500 }}
+          >
+            The Creative Page by LA
+          </motion.p>
 
-        {/* Main headline */}
-        <motion.h1
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 0.8 }}
-          className="font-heading text-5xl md:text-7xl lg:text-8xl leading-tight mb-4"
-          style={{
-            color: '#2C2C2C',
-            letterSpacing: '-0.02em',
-            lineHeight: '1.1',
-          }}
-        >
-          The Page Is
-          <br />
-          <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Blank.</span>
-        </motion.h1>
+          {/* Main headline — one serif, one italic accent */}
+          <motion.h1
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1, delay: 0.8 }}
+            className="font-heading text-5xl md:text-7xl lg:text-[5.5rem] leading-[1.05] mb-6"
+            style={{ color: '#2C2C2C', letterSpacing: '-0.02em' }}
+          >
+            Where Creativity
+            <br />
+            Meets <span style={{ color: '#688288', fontStyle: 'italic' }}>Everyday Life.</span>
+          </motion.h1>
 
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, delay: 1.1 }}
-          className="font-heading text-3xl md:text-5xl lg:text-6xl italic mb-10"
-          style={{ color: '#688288', letterSpacing: '-0.01em' }}
-        >
-          Until We Write It.
-        </motion.h2>
+          {/* Divider */}
+          <motion.div
+            initial={{ scaleX: 0 }}
+            animate={{ scaleX: 1 }}
+            transition={{ duration: 0.8, delay: 1.2 }}
+            className="w-16 h-px mb-8 origin-left"
+            style={{ backgroundColor: '#D8B46A' }}
+          />
 
-        {/* Divider */}
-        <motion.div
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 0.8, delay: 1.4 }}
-          className="w-16 h-px mb-8 origin-center"
-          style={{ backgroundColor: '#D8B46A' }}
-        />
+          {/* Supporting copy */}
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.8, delay: 1.4 }}
+            className="font-montserrat text-base md:text-lg max-w-xl mb-12"
+            style={{ color: '#3a3a3a', fontWeight: 400, lineHeight: '1.7' }}
+          >
+            Thoughtful design, meaningful storytelling, and creative solutions for brands,
+            businesses, books, homes, and the beautifully unexpected ideas in between.
+          </motion.p>
 
-        {/* Subheadline */}
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.8, delay: 1.6 }}
-          className="font-montserrat text-sm md:text-base max-w-md leading-relaxed mb-10"
-          style={{ color: '#BA928B', fontWeight: 300, letterSpacing: '0.05em' }}
-        >
-          Creative strategy, digital design, and curated lifestyle — crafted with intention.
-        </motion.p>
-
-        {/* CTA button */}
-        <motion.button
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 1.8 }}
-          onClick={() => document.querySelector('#portfolio')?.scrollIntoView({ behavior: 'smooth' })}
-          className="font-montserrat text-xs tracking-[0.3em] uppercase px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg"
-          style={{
-            backgroundColor: '#CA9698',
-            color: '#F6F2F1',
-            letterSpacing: '0.2em',
-          }}
-          whileHover={{ scale: 1.02, backgroundColor: '#688288' }}
-        >
-          Explore the Work
-        </motion.button>
+          {/* Buttons */}
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 1.6 }}
+            className="flex flex-col sm:flex-row gap-4"
+          >
+            <button
+              onClick={() => document.querySelector('#portfolio')?.scrollIntoView({ behavior: 'smooth' })}
+              className="font-montserrat text-xs md:text-sm tracking-[0.25em] uppercase px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg"
+              style={{ backgroundColor: '#2C2C2C', color: '#F6F2F1', fontWeight: 500 }}
+              onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = '#688288')}
+              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = '#2C2C2C')}
+            >
+              Explore My Work
+            </button>
+            <button
+              onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
+              className="font-montserrat text-xs md:text-sm tracking-[0.25em] uppercase px-8 py-4 rounded-full transition-all duration-300 hover:shadow-lg"
+              style={{
+                backgroundColor: 'transparent',
+                color: '#2C2C2C',
+                border: '1.5px solid #2C2C2C',
+                fontWeight: 500,
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.backgroundColor = '#CA9698';
+                e.currentTarget.style.color = '#F6F2F1';
+                e.currentTarget.style.borderColor = '#CA9698';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.backgroundColor = 'transparent';
+                e.currentTarget.style.color = '#2C2C2C';
+                e.currentTarget.style.borderColor = '#2C2C2C';
+              }}
+            >
+              Start a Project
+            </button>
+          </motion.div>
+        </div>
       </div>
 
-      {/* Scroll indicator */}
+      {/* Subtle downward arrow indicator */}
       <motion.button
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 2.2 }}
         onClick={scrollToAbout}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
+        aria-label="Scroll down"
       >
-        <span className="font-montserrat text-xs tracking-[0.3em] uppercase" style={{ color: '#CA9698', opacity: 0.7 }}>
-          Scroll to Enter
-        </span>
         <motion.div
           animate={{ y: [0, 6, 0] }}
-          transition={{ duration: 1.5, repeat: Infinity, ease: 'easeInOut' }}
-          className="w-px h-8"
-          style={{ backgroundColor: '#CA9698', opacity: 0.5 }}
-        />
+          transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+        >
+          <ChevronDown size={22} strokeWidth={1.5} style={{ color: '#688288', opacity: 0.7 }} />
+        </motion.div>
       </motion.button>
     </section>
   );
