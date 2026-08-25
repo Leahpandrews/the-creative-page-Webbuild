@@ -52,9 +52,11 @@ export default function HeroSection() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <span className="font-heading text-xl md:text-2xl tracking-wide" style={{ color: '#2C2C2C', letterSpacing: '0.02em' }}>
-            The Creative Page
-          </span>
+          <img
+            src="https://media.base44.com/images/public/6a871fb90dda86953672a969/9a1f3dd3f_TCPPrimaryLogo.png"
+            alt="The Creative Page logo"
+            className="h-14 w-14 md:h-16 md:w-16 rounded-full object-cover"
+          />
         </motion.div>
         <motion.div
           initial={{ opacity: 0, x: 20 }}
