@@ -55,7 +55,7 @@ export default function HeroSection() {
           <img
             src="https://media.base44.com/images/public/6a871fb90dda86953672a969/9a1f3dd3f_TCPPrimaryLogo.png"
             alt="The Creative Page logo"
-            className="h-14 w-14 md:h-16 md:w-16 rounded-full object-cover"
+            className="h-28 w-28 md:h-40 md:w-40 rounded-full object-cover"
           />
         </motion.div>
         <motion.div
