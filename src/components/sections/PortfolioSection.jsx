@@ -5,10 +5,10 @@ import { Image } from '@/components/ui/image';
 const portfolioItems = [
   {
     id: 1,
-    title: 'Pages from Joan',
+    title: 'Brand Identity Systems',
     category: 'Art & Design',
     description: 'Complete visual identity packages for lifestyle and creative brands.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/bc56d8de6_ChatGPTImageAug26202604_40_12PM1.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/92f168329_generated_52e8821e.png',
     size: 'large',
     accent: '#CA9698',
   },
@@ -17,7 +17,7 @@ const portfolioItems = [
     title: 'Color Your Happy',
     category: 'Published Work',
     description: 'A published title celebrating creative living and joyful expression.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/8041634f1_ChatGPTImageAug26202604_40_13PM2.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/2d852ad6f_generated_bae2209d.png',
     size: 'small',
     accent: '#688288',
   },
@@ -81,7 +81,7 @@ export default function PortfolioSection() {
         >
           <span className="w-8 h-px" style={{ backgroundColor: '#D8B46A' }} />
           <span className="font-montserrat text-xs tracking-[0.4em] uppercase" style={{ color: '#CA9698' }}>
-            The Creative Portfolio
+            The Gallery Wall
           </span>
         </motion.div>
 
@@ -93,9 +93,9 @@ export default function PortfolioSection() {
             className="font-heading text-4xl md:text-6xl leading-tight"
             style={{ color: '#2C2C2C' }}
           >
-            A few favorite
+            Selected
             <br />
-            <span style={{ color: '#688288', fontStyle: 'italic' }}>Pages.</span>
+            <span style={{ color: '#688288', fontStyle: 'italic' }}>Works.</span>
           </motion.h2>
 
           <motion.p
@@ -105,7 +105,7 @@ export default function PortfolioSection() {
             className="font-montserrat text-sm max-w-xs"
             style={{ color: '#BA928B', lineHeight: '1.8' }}
           >
-            From thoughtful brand identities and author platforms to books, digital art, and beautifully unexpected projects—each piece begins with an idea and becomes something meaningful.
+            A curated glimpse into the breadth of creative work — from brand design to lifestyle storytelling.
           </motion.p>
         </div>
       </div>

@@ -9,7 +9,7 @@ const services = [
     title: 'Art & Design',
     description: 'From digital art prints and custom templates to full brand identity systems. Every pixel is placed with purpose — creating visual stories that stop the scroll and start the conversation.',
     offerings: ['Brand Identity', 'Digital Art Prints', 'Custom Templates', 'Creative Direction'],
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/92f168329_generated_52e8821e.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/bc56d8de6_ChatGPTImageAug26202604_40_12PM1.png',
     accent: '#CA9698',
   },
   {
@@ -18,7 +18,7 @@ const services = [
     title: 'Books & Stories',
     description: 'As a published author and avid reader, I share handpicked literary gems, honest book reviews, exclusive deals, and the joy of getting completely lost in a story.',
     offerings: ['Book Recommendations', 'Author Interviews', 'Reading Guides', 'Published Works'],
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/2d852ad6f_generated_bae2209d.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/8041634f1_ChatGPTImageAug26202604_40_13PM2.png',
     accent: '#688288',
   },
   {
@@ -78,21 +78,33 @@ export default function ServicesSection() {
         >
           <span className="w-8 h-px" style={{ backgroundColor: '#D8B46A' }} />
           <span className="font-montserrat text-xs tracking-[0.4em] uppercase" style={{ color: '#CA9698' }}>
-            The Blueprint
+            The Creative Portfolio
           </span>
         </motion.div>
 
-        <motion.h2
-          initial={{ opacity: 0, y: 30 }}
-          animate={visible ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="font-heading text-4xl md:text-6xl leading-tight max-w-2xl"
-          style={{ color: '#2C2C2C' }}
-        >
-          The Creative
-          <br />
-          <span style={{ color: '#688288', fontStyle: 'italic' }}>Process.</span>
-        </motion.h2>
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <motion.h2
+            initial={{ opacity: 0, y: 30 }}
+            animate={visible ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="font-heading text-4xl md:text-6xl leading-tight max-w-2xl"
+            style={{ color: '#2C2C2C' }}
+          >
+            A few favorite
+            <br />
+            <span style={{ color: '#688288', fontStyle: 'italic' }}>Pages.</span>
+          </motion.h2>
+
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={visible ? { opacity: 1 } : {}}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            className="font-montserrat text-sm max-w-xs"
+            style={{ color: '#BA928B', lineHeight: '1.8' }}
+          >
+            From thoughtful brand identities and author platforms to books, digital art, and beautifully unexpected projects—each piece begins with an idea and becomes something meaningful.
+          </motion.p>
+        </div>
       </div>
 
       {/* Services grid */}
