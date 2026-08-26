@@ -128,23 +128,6 @@ export default function AboutSection() {
               </div>
             ))}
           </div>
-
-          {/* Tags */}
-          <div className="flex flex-wrap gap-2">
-            {['Digital Design', 'Published Author', 'Travel Writer', 'Content Creator', 'Brand Strategist'].map((tag) => (
-              <span
-                key={tag}
-                className="font-montserrat text-xs tracking-wider px-4 py-2 rounded-full"
-                style={{
-                  backgroundColor: '#EAD6D6',
-                  color: '#688288',
-                  border: '1px solid rgba(202, 150, 152, 0.3)',
-                }}
-              >
-                {tag}
-              </span>
-            ))}
-          </div>
         </motion.div>
       </div>
     </section>
