@@ -57,23 +57,34 @@ export default function HeroSection() {
             className="h-28 w-28 md:h-40 md:w-40 rounded-full object-cover"
           />
         </motion.div>
-        <motion.div
-          initial={{ opacity: 0, x: 20 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="hidden md:flex items-center gap-10"
-        >
-          {['About', 'Services', 'Portfolio', 'Contact'].map((item) => (
-            <button
-              key={item}
-              onClick={() => document.querySelector(`#${item.toLowerCase()}`)?.scrollIntoView({ behavior: 'smooth' })}
-              className="font-montserrat text-sm tracking-[0.15em] uppercase hover-underline transition-opacity hover:opacity-70"
-              style={{ color: '#2C2C2C', fontWeight: 500 }}
-            >
-              {item}
-            </button>
-          ))}
-        </motion.div>
+        <div className="hidden md:flex flex-col items-end gap-3">
+          <motion.p
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            className="font-montserrat text-xs tracking-[0.35em] uppercase"
+            style={{ color: '#CA9698', fontWeight: 500 }}
+          >
+            The Creative Page by LA
+          </motion.p>
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="flex items-center gap-10"
+          >
+            {['About', 'Services', 'Portfolio', 'Contact'].map((item) => (
+              <button
+                key={item}
+                onClick={() => document.querySelector(`#${item.toLowerCase()}`)?.scrollIntoView({ behavior: 'smooth' })}
+                className="font-montserrat text-sm tracking-[0.15em] uppercase hover-underline transition-opacity hover:opacity-70"
+                style={{ color: '#2C2C2C', fontWeight: 500 }}
+              >
+                {item}
+              </button>
+            ))}
+          </motion.div>
+        </div>
       </div>
 
       {/* Thin top golden line */}
@@ -88,17 +99,6 @@ export default function HeroSection() {
       {/* Hero content — left aligned for confident hierarchy */}
       <div className="absolute inset-0 flex items-center px-8 md:px-16 lg:px-24 z-10">
         <div className="max-w-2xl">
-          {/* Eyebrow */}
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            className="font-montserrat text-xs md:text-sm tracking-[0.35em] uppercase mb-6"
-            style={{ color: '#CA9698', fontWeight: 500 }}
-          >
-            The Creative Page by LA
-          </motion.p>
-
           {/* Main headline — one serif, one italic accent */}
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
