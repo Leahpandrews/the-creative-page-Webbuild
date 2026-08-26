@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
-import { ChevronDown } from 'lucide-react';
 
 export default function HeroSection() {
   const [scrollY, setScrollY] = useState(0);
@@ -176,22 +175,6 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Subtle downward arrow indicator */}
-      <motion.button
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2.2 }}
-        onClick={scrollToAbout}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10"
-        aria-label="Scroll down"
-      >
-        <motion.div
-          animate={{ y: [0, 6, 0] }}
-          transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
-        >
-          <ChevronDown size={22} strokeWidth={1.5} style={{ color: '#688288', opacity: 0.7 }} />
-        </motion.div>
-      </motion.button>
     </section>
   );
 }

@@ -117,11 +117,6 @@
   border-radius: 2px;
 }
 
-/* Custom cursor */
-* {
-  cursor: none;
-}
-
 /* Smooth scrolling */
 html {
   scroll-behavior: smooth;

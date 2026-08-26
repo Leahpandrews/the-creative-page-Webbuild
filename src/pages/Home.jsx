@@ -1,4 +1,3 @@
-import CustomCursor from '@/components/CustomCursor';
 import FloatingNav from '@/components/FloatingNav';
 import HeroSection from '@/components/sections/HeroSection';
 import AboutSection from '@/components/sections/AboutSection';
@@ -10,7 +9,6 @@ import FooterSection from '@/components/sections/FooterSection';
 export default function Home() {
   return (
     <div style={{ backgroundColor: '#F6F2F1' }}>
-      <CustomCursor />
       <FloatingNav />
       <HeroSection />
       <AboutSection />
