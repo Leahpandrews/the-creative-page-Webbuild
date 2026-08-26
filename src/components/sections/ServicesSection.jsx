@@ -8,8 +8,8 @@ const services = [
     phase: 'Concept',
     title: 'Art & Design',
     description: 'From digital art prints and custom templates to full brand identity systems. Every pixel is placed with purpose — creating visual stories that stop the scroll and start the conversation.',
-    offerings: ['Brand Identity', 'Digital Art Prints', 'Custom Templates', 'Creative Direction'],
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/bc56d8de6_ChatGPTImageAug26202604_40_12PM1.png',
+    offerings: ['Brand Identity', 'Digital Art Prints', 'Custom Templates', 'Creative Direction', 'DIY Projects', 'Graphic Design'],
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5d6090a9a_ChatGPTImageAug26202605_40_59PM1.png',
     accent: '#CA9698',
   },
   {
