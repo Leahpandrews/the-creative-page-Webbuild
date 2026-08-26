@@ -26,8 +26,8 @@ const services = [
     phase: 'Creation',
     title: 'Let\'s Travel',
     description: 'Curated travel itineraries, honest destination stories, and practical guides that transform wanderlust into a well-planned, unforgettable adventure. Every journey, beautifully documented.',
-    offerings: ['Travel Itineraries', 'Destination Guides', 'Travel Reviews', 'Planning Resources'],
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/f779a5632_generated_974ba9f8.png',
+    offerings: ['Travel Itineraries', 'Curated Creative Adventures', 'Travel Stories', 'Planning Resources', 'Published Travel Planner'],
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/9c11fccca_ChatGPTImageAug26202605_34_53PM1.png',
     accent: '#D8B46A',
   },
   {
