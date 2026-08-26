@@ -17,7 +17,7 @@ const services = [
     phase: 'Curation',
     title: 'Books & Stories',
     description: 'As a published author and avid reader, I share handpicked literary gems, honest book reviews, exclusive deals, and the joy of getting completely lost in a story.',
-    offerings: ['Book Recommendations', 'Author Interviews', 'Reading Guides', 'Published Works'],
+    offerings: ['Book Recommendations', 'Book Cover Design', 'Publishing Guidance', 'Published Works'],
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/8041634f1_ChatGPTImageAug26202604_40_13PM2.png',
     accent: '#688288',
   },
