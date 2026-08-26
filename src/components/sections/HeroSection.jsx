@@ -57,23 +57,35 @@ export default function HeroSection() {
             className="h-28 w-28 md:h-40 md:w-40 rounded-full object-cover"
           />
         </motion.div>
-        <motion.div
-          initial={{ opacity: 0, x: 20 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className="hidden md:flex items-center gap-10"
-        >
-          {['About', 'Services', 'Portfolio', 'Contact'].map((item) => (
-            <button
-              key={item}
-              onClick={() => document.querySelector(`#${item.toLowerCase()}`)?.scrollIntoView({ behavior: 'smooth' })}
-              className="font-montserrat text-sm tracking-[0.15em] uppercase hover-underline transition-opacity hover:opacity-70"
-              style={{ color: '#2C2C2C', fontWeight: 500 }}
-            >
-              {item}
-            </button>
-          ))}
-        </motion.div>
+        <div className="hidden md:flex flex-col items-end gap-4">
+          <motion.p
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            className="font-montserrat text-sm max-w-xs text-right"
+            style={{ color: '#3a3a3a', fontWeight: 400, lineHeight: '1.7' }}
+          >
+            Thoughtful design, meaningful storytelling, and creative solutions for brands,
+            businesses, books, homes, and the beautifully unexpected ideas in between.
+          </motion.p>
+          <motion.div
+            initial={{ opacity: 0, x: 20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="flex items-center gap-10"
+          >
+            {['About', 'Services', 'Portfolio', 'Contact'].map((item) => (
+              <button
+                key={item}
+                onClick={() => document.querySelector(`#${item.toLowerCase()}`)?.scrollIntoView({ behavior: 'smooth' })}
+                className="font-montserrat text-sm tracking-[0.15em] uppercase hover-underline transition-opacity hover:opacity-70"
+                style={{ color: '#2C2C2C', fontWeight: 500 }}
+              >
+                {item}
+              </button>
+            ))}
+          </motion.div>
+        </div>
       </div>
 
       {/* Thin top golden line */}
@@ -120,18 +132,6 @@ export default function HeroSection() {
             className="w-16 h-px mb-8 origin-left"
             style={{ backgroundColor: '#D8B46A' }}
           />
-
-          {/* Supporting copy */}
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.8, delay: 1.4 }}
-            className="font-montserrat text-base md:text-lg max-w-xl mb-12"
-            style={{ color: '#3a3a3a', fontWeight: 400, lineHeight: '1.7' }}
-          >
-            Thoughtful design, meaningful storytelling, and creative solutions for brands,
-            businesses, books, homes, and the beautifully unexpected ideas in between.
-          </motion.p>
 
           {/* Buttons */}
           <motion.div
