@@ -35,8 +35,8 @@ const services = [
     phase: 'Connection',
     title: 'Happy Hour Haul',
     description: 'Playful product recommendations, fun lifestyle finds, and those relatable wine-fueled shopping moments that make life a little more joyful. Shopping as a creative sport.',
-    offerings: ['Product Reviews', 'Lifestyle Finds', 'Curated Hauls', 'Shopping Guides'],
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/10fc89cc6_generated_1af4db44.png',
+    offerings: ['Product Reviews', 'Lifestyle Finds', 'Curated Hauls'],
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/403675eb8_ChatGPTImageAug26202605_34_53PM2.png',
     accent: '#BA928B',
   },
 ];
