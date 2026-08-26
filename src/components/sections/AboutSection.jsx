@@ -54,8 +54,8 @@ export default function AboutSection() {
         >
           <div className="img-zoom relative" style={{ aspectRatio: '3/4', borderRadius: '2px' }}>
             <Image
-              src="https://media.base44.com/images/public/6a871fb90dda86953672a969/8e58dce87_generated_ad98012f.png"
-              alt="Creative workspace with art supplies and golden afternoon light"
+              src="https://media.base44.com/images/public/6a871fb90dda86953672a969/877d93a67_ChatGPTImageAug26202604_10_23PM.png"
+              alt="Leah at her desk drawing in a sketchbook"
               className="w-full h-full rounded-sm"
               fittingType="fill"
             />
