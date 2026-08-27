@@ -44,7 +44,7 @@ const portfolioItems = [
     title: 'Happy Hour Haul',
     category: 'Lifestyle',
     description: 'Curated product recommendations and lifestyle moments worth sharing.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/403675eb8_ChatGPTImageAug26202605_34_53PM2.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/524833658_ChatGPTImageAug26202609_17_47PM.png',
     size: 'medium',
     accent: '#7D989C',
   },
