@@ -5,37 +5,37 @@ import { Image } from '@/components/ui/image';
 const services = [
   {
     step: '01',
-    phase: 'Concept',
-    title: 'Art & Design',
-    description: 'From digital art prints and custom templates to full brand identity systems. Every pixel is placed with purpose — creating visual stories that stop the scroll and start the conversation.',
-    offerings: ['Brand Identity', 'Digital Art Prints', 'Custom Templates', 'Creative Direction', 'DIY Projects', 'Graphic Design'],
+    phase: 'Read',
+    title: 'Books to Inspire',
+    description: 'Explore colorful, meaningful books created to encourage creativity, capture memories, and bring a little more joy to everyday life.',
+    cta: 'Shop My Books',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5d6090a9a_ChatGPTImageAug26202605_40_59PM1.png',
     accent: '#CA9698',
   },
   {
     step: '02',
-    phase: 'Curation',
-    title: 'Books & Stories',
-    description: 'As a published author and avid reader, I share handpicked literary gems, honest book reviews, exclusive deals, and the joy of getting completely lost in a story.',
-    offerings: ['Book Recommendations', 'Book Cover Design', 'Publishing Guidance', 'Published Works'],
+    phase: 'Shop',
+    title: 'Designs to Love',
+    description: 'Browse printable art, digital designs, patterns, and creative collections made for celebrating, decorating, gifting, and creating.',
+    cta: 'Visit the Etsy Shop',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/8041634f1_ChatGPTImageAug26202604_40_13PM2.png',
     accent: '#688288',
   },
   {
     step: '03',
-    phase: 'Creation',
-    title: 'Let\'s Travel',
-    description: 'Curated travel itineraries, honest destination stories, and practical guides that transform wanderlust into a well-planned, unforgettable adventure. Every journey, beautifully documented.',
-    offerings: ['Travel Itineraries', 'Curated Creative Adventures', 'Travel Stories', 'Planning Resources', 'Published Travel Planner'],
+    phase: 'Create',
+    title: 'Ideas Brought to Life',
+    description: 'From branding and websites to books, custom artwork, and wonderfully unexpected ideas, let\u2019s create something uniquely yours.',
+    cta: 'Start a Project',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/9c11fccca_ChatGPTImageAug26202605_34_53PM1.png',
     accent: '#D8B46A',
   },
   {
     step: '04',
-    phase: 'Connection',
-    title: 'Happy Hour Haul',
-    description: 'Playful product recommendations, fun lifestyle finds, and those relatable wine-fueled shopping moments that make life a little more joyful. Shopping as a creative sport.',
-    offerings: ['Product Reviews', 'Lifestyle Finds', 'Curated Hauls'],
+    phase: 'Travel',
+    title: 'Adventures Made Personal',
+    description: 'Discover thoughtfully planned getaways, travel inspiration, and resources designed to make your next adventure feel effortless and memorable.',
+    cta: 'Explore Travel',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/403675eb8_ChatGPTImageAug26202605_34_53PM2.png',
     accent: '#BA928B',
   },
@@ -166,21 +166,28 @@ export default function ServicesSection() {
                   {service.description}
                 </p>
 
-                {/* Offerings */}
-                <div className="flex flex-wrap gap-2">
-                  {service.offerings.map((item) => (
-                    <span
-                      key={item}
-                      className="font-montserrat text-xs tracking-wide px-3 py-1 rounded-full"
-                      style={{
-                        backgroundColor: '#EAD6D6',
-                        color: '#688288',
-                        border: `1px solid ${service.accent}33`,
-                      }}
-                    >
-                      {item}
-                    </span>
-                  ))}
+                {/* CTA */}
+                <div className="mt-2">
+                  <button
+                    onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
+                    className="font-montserrat text-xs tracking-[0.25em] uppercase px-6 py-3 rounded-full transition-all duration-300"
+                    style={{
+                      backgroundColor: 'transparent',
+                      color: service.accent,
+                      border: `1.5px solid ${service.accent}`,
+                      fontWeight: 500,
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.backgroundColor = service.accent;
+                      e.currentTarget.style.color = '#F6F2F1';
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.backgroundColor = 'transparent';
+                      e.currentTarget.style.color = service.accent;
+                    }}
+                  >
+                    {service.cta}
+                  </button>
                 </div>
               </div>
 
