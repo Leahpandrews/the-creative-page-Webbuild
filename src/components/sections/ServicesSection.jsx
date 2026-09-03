@@ -9,7 +9,7 @@ const services = [
     title: 'Books to Inspire',
     description: 'Explore colorful, meaningful books created to encourage creativity, capture memories, and bring a little more joy to everyday life.',
     cta: 'Shop My Books',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5d6090a9a_ChatGPTImageAug26202605_40_59PM1.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/4aecc165c_ChatGPTImageSep2202609_16_16PM.png',
     accent: '#CA9698',
   },
   {
