@@ -18,7 +18,7 @@ const services = [
     title: 'Designs to Love',
     description: 'Browse printable art, digital designs, patterns, and creative collections made for celebrating, decorating, gifting, and creating.',
     cta: 'Visit the Etsy Shop',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/8041634f1_ChatGPTImageAug26202604_40_13PM2.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/77661f251_designs-to-love-card-800x800.png',
     accent: '#688288',
   },
   {
