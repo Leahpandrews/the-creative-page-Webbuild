@@ -6,6 +6,7 @@ import PageNotFound from './lib/PageNotFound';
 import { AuthProvider } from '@/lib/AuthContext';
 import ScrollToTop from './components/ScrollToTop';
 import Home from '@/pages/Home';
+import Travel from '@/pages/Travel';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
           <ScrollToTop />
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/travel" element={<Travel />} />
             <Route path="*" element={<PageNotFound />} />
           </Routes>
         </Router>

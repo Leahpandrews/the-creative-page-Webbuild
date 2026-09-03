@@ -1,4 +1,5 @@
 import { useRef, useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
 
@@ -36,6 +37,7 @@ const services = [
     title: 'Adventures Made Personal',
     description: 'Discover thoughtfully planned getaways, travel inspiration, and resources designed to make your next adventure feel effortless and memorable.',
     cta: 'Explore Travel',
+    link: '/travel',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5a6a6a3ad_ChatGPTImageSep2202609_16_40PM.png',
     accent: '#BA928B',
   },
@@ -45,6 +47,7 @@ export default function ServicesSection() {
   const [visible, setVisible] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
   const ref = useRef(null);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -169,7 +172,7 @@ export default function ServicesSection() {
                 {/* CTA */}
                 <div className="mt-2">
                   <button
-                    onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
+                    onClick={() => service.link ? navigate(service.link) : document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
                     className="font-montserrat text-xs tracking-[0.25em] uppercase px-6 py-3 rounded-full transition-all duration-300"
                     style={{
                       backgroundColor: 'transparent',
