@@ -36,7 +36,7 @@ const services = [
     title: 'Adventures Made Personal',
     description: 'Discover thoughtfully planned getaways, travel inspiration, and resources designed to make your next adventure feel effortless and memorable.',
     cta: 'Explore Travel',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/403675eb8_ChatGPTImageAug26202605_34_53PM2.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5a6a6a3ad_ChatGPTImageSep2202609_16_40PM.png',
     accent: '#BA928B',
   },
 ];
