@@ -45,7 +45,7 @@ export default function HeroSection() {
       />
 
       {/* Top navigation bar */}
-      <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-8 py-7 md:px-16 z-10">
+      <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-8 py-7 md:px-16 z-30">
         <motion.div
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
