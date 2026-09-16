@@ -3,8 +3,8 @@ import { Image } from '@/components/ui/image';
 export default function TestimonialCard({ quote, author, role, image }) {
   if (image) {
     return (
-      <div className="rounded overflow-hidden h-full" style={{ boxShadow: '0 4px 24px rgba(202,150,152,0.06)' }}>
-        <Image src={image} alt={author || 'Customer review'} className="w-full h-full" fittingType="fit" />
+      <div className="rounded overflow-hidden w-full aspect-[4/5]" style={{ boxShadow: '0 4px 24px rgba(202,150,152,0.06)' }}>
+        <Image src={image} alt={author || 'Customer review'} className="w-full h-full" fittingType="fill" />
       </div>
     );
   }

@@ -36,7 +36,15 @@ export default function KindWords() {
             and Happy <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Customers.</span>
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={visible ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="mx-auto max-w-3xl mb-8"
+        >
+          <TestimonialCard {...joanTestimonial} />
+        </motion.div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {imageReviews.map((t, i) => (
             <motion.div
               key={i}
@@ -48,14 +56,6 @@ export default function KindWords() {
             </motion.div>
           ))}
         </div>
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={visible ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, delay: 0.3 }}
-          className="mx-auto max-w-3xl"
-        >
-          <TestimonialCard {...joanTestimonial} />
-        </motion.div>
       </div>
     </section>
   );
