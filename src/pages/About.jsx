@@ -2,6 +2,8 @@ import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 import { motion } from 'framer-motion';
 import useInView from '@/hooks/useInView';
+import AboutBackground from '@/components/sections/about/AboutBackground';
+import AboutBrandStory from '@/components/sections/about/AboutBrandStory';
 
 const funFacts = [
   'I was on the cover of the March/April 1998 issue of the American Girl Magazine',
@@ -34,6 +36,8 @@ const manyPages = [
 
 export default function About() {
   const [storyRef, storyVisible] = useInView(0.1);
+  const [bgRef, bgVisible] = useInView(0.1);
+  const [brandRef, brandVisible] = useInView(0.1);
   const [bringRef, bringVisible] = useInView(0.1);
   const [pagesRef, pagesVisible] = useInView(0.1);
   const [proRef, proVisible] = useInView(0.1);
@@ -70,6 +74,14 @@ export default function About() {
             </motion.p>
           </div>
         </div>
+      </section>
+
+      <section ref={bgRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
+        <AboutBackground visible={bgVisible} />
+      </section>
+
+      <section ref={brandRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
+        <AboutBrandStory visible={brandVisible} />
       </section>
 
       <section ref={factsRef} className="py-20 md:py-24 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#CA9698' }}>

@@ -1,7 +1,7 @@
 import Hero from '@/components/sections/home/Hero';
 import AboutPreview from '@/components/sections/home/AboutPreview';
 import VisitorPaths from '@/components/sections/home/VisitorPaths';
-import PortfolioPreview from '@/components/sections/home/PortfolioPreview';
+import PortfolioSection from '@/components/sections/PortfolioSection';
 import CreativePhilosophy from '@/components/sections/home/CreativePhilosophy';
 import KindWords from '@/components/sections/home/KindWords';
 import FinalCTA from '@/components/sections/home/FinalCTA';
@@ -12,7 +12,7 @@ export default function Home() {
       <Hero />
       <AboutPreview />
       <VisitorPaths />
-      <PortfolioPreview />
+      <PortfolioSection />
       <CreativePhilosophy />
       <KindWords />
       <FinalCTA />

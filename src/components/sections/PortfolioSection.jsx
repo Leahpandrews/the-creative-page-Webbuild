@@ -1,6 +1,7 @@
 import { useRef, useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
+import { useNavigate } from 'react-router-dom';
 
 const portfolioItems = [
   {
@@ -54,6 +55,7 @@ export default function PortfolioSection() {
   const [visible, setVisible] = useState(false);
   const [hoveredId, setHoveredId] = useState(null);
   const ref = useRef(null);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -304,11 +306,11 @@ export default function PortfolioSection() {
         className="text-center mt-16"
       >
         <button
-          onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
+          onClick={() => navigate('/portfolio')}
           className="font-montserrat text-xs tracking-[0.3em] uppercase border-b pb-1 transition-all duration-300 hover:opacity-60"
           style={{ color: '#CA9698', borderColor: '#D8B46A' }}
         >
-          Start a Project Together →
+          Explore the Full Portfolio →
         </button>
       </motion.div>
     </section>
