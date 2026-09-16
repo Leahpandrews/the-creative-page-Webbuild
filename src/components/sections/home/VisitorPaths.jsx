@@ -31,7 +31,7 @@ const paths = [
     description: 'From branding and websites to books, custom artwork, and wonderfully unexpected ideas, let\u2019s create something uniquely yours.',
     cta: 'Start a Project',
     to: '/work-with-me',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/9c11fccca_ChatGPTImageAug26202605_34_53PM1.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/b375a88bc_PagesfromJoanbrandcollage.png',
     accent: '#D8B46A',
   },
   {
