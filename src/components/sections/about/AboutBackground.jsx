@@ -42,8 +42,8 @@ export default function AboutBackground({ visible }) {
       >
         <div className="img-zoom relative" style={{ aspectRatio: '4/5', borderRadius: '2px' }}>
           <Image
-            src="https://media.base44.com/images/public/6a871fb90dda86953672a969/877d93a67_ChatGPTImageAug26202604_10_23PM.png"
-            alt="Leah at her desk drawing in a sketchbook"
+            src="https://media.base44.com/images/public/6a871fb90dda86953672a969/b85f7b270_ChatGPTImageSep16202602_15_20PM.png"
+            alt="The first wooden signs Leah made as gifts"
             className="w-full h-full rounded-sm"
             fittingType="fill"
           />
