@@ -6,43 +6,33 @@ import useInView from '@/hooks/useInView';
 const paths = [
   {
     step: '01',
-    phase: 'Read',
-    title: 'Books to Inspire',
-    description: 'Explore colorful, meaningful books created to encourage creativity, capture memories, and bring a little more joy to everyday life.',
-    cta: 'Shop My Books',
-    to: '/books',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/4aecc165c_ChatGPTImageSep2202609_16_16PM.png',
+    phase: 'Strategy',
+    title: 'Brand Strategy and Publishing',
+    description: 'From brand identity systems to published books, I help bring cohesive, meaningful stories to life across every page and platform.',
+    cta: 'Start a Project',
+    to: '/work-with-me',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/b375a88bc_PagesfromJoanbrandcollage.png',
     accent: '#CA9698',
   },
   {
     step: '02',
-    phase: 'Shop',
-    title: 'Designs to Love',
-    description: 'Browse printable art, digital designs, patterns, and creative collections made for celebrating, decorating, gifting, and creating.',
-    cta: 'Visit the Shop',
-    to: '/shop',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/77661f251_designs-to-love-card-800x800.png',
+    phase: 'Design',
+    title: 'Logos, Custom Art and Product Design',
+    description: 'Original logos, custom artwork, and thoughtfully designed products — from faith-inspired prints to seasonal collections and everything in between.',
+    cta: 'Start a Project',
+    to: '/work-with-me',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/9d4621e40_ChatGPTImageSep16202601_44_26PM.png',
     accent: '#688288',
   },
   {
     step: '03',
-    phase: 'Create',
-    title: 'Ideas Brought to Life',
-    description: 'From branding and websites to books, custom artwork, and wonderfully unexpected ideas, let\u2019s create something uniquely yours.',
+    phase: 'Innovation',
+    title: 'Idea and Product Development + AI Workflows',
+    description: 'Turning scattered ideas into settled systems — product development, creative journals, and AI-powered workflows that help makers and brands move forward.',
     cta: 'Start a Project',
     to: '/work-with-me',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/63155007b_ChatGPTImageSep2202610_18_14PM.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/4af5e2737_ChatGPTImageSep16202601_44_14PM.png',
     accent: '#D8B46A',
-  },
-  {
-    step: '04',
-    phase: 'Travel',
-    title: 'Adventures Made Personal',
-    description: 'Discover thoughtfully planned getaways, travel inspiration, and resources designed to make your next adventure feel effortless and memorable.',
-    cta: 'Explore Travel',
-    to: '/travel',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5a6a6a3ad_ChatGPTImageSep2202609_16_40PM.png',
-    accent: '#BA928B',
   },
 ];
 
@@ -64,7 +54,7 @@ export default function VisitorPaths() {
             or plan a memorable adventure, there's a page waiting for you.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {paths.map((p, i) => (
             <motion.div
               key={p.step}
