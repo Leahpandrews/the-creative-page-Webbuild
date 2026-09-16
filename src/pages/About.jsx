@@ -1,6 +1,7 @@
 import PageHero from '@/components/PageHero';
 import CTASection from '@/components/CTASection';
 import { motion } from 'framer-motion';
+import { Image } from '@/components/ui/image';
 import useInView from '@/hooks/useInView';
 import AboutBackground from '@/components/sections/about/AboutBackground';
 import AboutBrandStory from '@/components/sections/about/AboutBrandStory';
@@ -54,24 +55,41 @@ export default function About() {
       />
 
       <section ref={storyRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
-        <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>My Story</span>
-          <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-            How it all <span style={{ color: '#CA9698', fontStyle: 'italic' }}>came together.</span>
-          </h2>
-          <div className="space-y-5">
-            <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
-              I have been creating in one form or another for more than twenty years. Over time, that instinct grew from a personal outlet into a business — and from making individual designs into helping people shape entire ideas.
-            </motion.p>
-            <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6, delay: 0.1 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
-              My professional background taught me to listen carefully, understand complicated needs, improve processes and carry projects across the finish line. My creative work taught me to trust curiosity, see possibilities and make room for ideas that do not fit neatly into a predefined category. Together, those experiences shaped the way I work today: imaginative, strategic, highly resourceful and deeply invested in the finished result.
-            </motion.p>
-            <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6, delay: 0.2 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
-              Sometimes that result is a brand identity. Sometimes it is a book, a website, an art collection, a travel plan, an AI-enabled product or a project no one has quite named yet. What connects the work is the belief that a good idea deserves both creativity and follow-through.
-            </motion.p>
-            <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6, delay: 0.3 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
-              What started as a hobby and a therapeutic pastime has become something I not only love to do but have quickly realized I love sharing with others. From a marketing internship during college to my first marketing job post-college, taking some classes on Photoshop and then learning Canva, designing has been something I've loved for a while. The brand started as a simple art and graphic design business, doing projects for friends, family and with the Etsy shop. Over time it has evolved into so much more, blending art, travel, storytelling, inspiration and all things creative into everyday life.
-            </motion.p>
+        <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            animate={storyVisible ? { opacity: 1, x: 0 } : {}}
+            transition={{ duration: 0.8 }}
+            className="relative"
+          >
+            <div className="img-zoom relative" style={{ aspectRatio: '4/5', borderRadius: '2px' }}>
+              <Image
+                src="https://media.base44.com/images/public/6a871fb90dda86953672a969/877d93a67_ChatGPTImageAug26202604_10_23PM.png"
+                alt="Leah at her desk drawing in a sketchbook"
+                className="w-full h-full rounded-sm"
+                fittingType="fill"
+              />
+            </div>
+          </motion.div>
+          <div>
+            <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>My Story</span>
+            <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
+              How it all <span style={{ color: '#CA9698', fontStyle: 'italic' }}>came together.</span>
+            </h2>
+            <div className="space-y-5">
+              <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
+                I have been creating in one form or another for more than twenty years. Over time, that instinct grew from a personal outlet into a business — and from making individual designs into helping people shape entire ideas.
+              </motion.p>
+              <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6, delay: 0.1 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
+                My professional background taught me to listen carefully, understand complicated needs, improve processes and carry projects across the finish line. My creative work taught me to trust curiosity, see possibilities and make room for ideas that do not fit neatly into a predefined category. Together, those experiences shaped the way I work today: imaginative, strategic, highly resourceful and deeply invested in the finished result.
+              </motion.p>
+              <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6, delay: 0.2 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
+                Sometimes that result is a brand identity. Sometimes it is a book, a website, an art collection, a travel plan, an AI-enabled product or a project no one has quite named yet. What connects the work is the belief that a good idea deserves both creativity and follow-through.
+              </motion.p>
+              <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6, delay: 0.3 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
+                What started as a hobby and a therapeutic pastime has become something I not only love to do but have quickly realized I love sharing with others. From a marketing internship during college to my first marketing job post-college, taking some classes on Photoshop and then learning Canva, designing has been something I've loved for a while. The brand started as a simple art and graphic design business, doing projects for friends, family and with the Etsy shop. Over time it has evolved into so much more, blending art, travel, storytelling, inspiration and all things creative into everyday life.
+              </motion.p>
+            </div>
           </div>
         </div>
       </section>
