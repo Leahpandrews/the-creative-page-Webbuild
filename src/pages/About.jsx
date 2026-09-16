@@ -72,7 +72,7 @@ export default function About() {
             </div>
           </motion.div>
           <div>
-            <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>My Story</span>
+            <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>My Story</span>
             <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
               How it all <span style={{ color: '#CA9698', fontStyle: 'italic' }}>came together.</span>
             </h2>
@@ -121,7 +121,7 @@ export default function About() {
 
       <section ref={bringRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-5xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>What I Bring</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>What I Bring</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
             To a <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Project.</span>
           </h2>
@@ -138,7 +138,7 @@ export default function About() {
 
       <section ref={pagesRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
         <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>The Many Pages</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>The Many Pages</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
             of <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Leah.</span>
           </h2>
@@ -158,7 +158,7 @@ export default function About() {
 
       <section ref={proRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>Professional Perspective</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Professional Perspective</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
             Beyond the <span style={{ color: '#CA9698', fontStyle: 'italic' }}>creative work.</span>
           </h2>

@@ -18,7 +18,7 @@ export default function PageHero({ label, title, titleAccent, text, buttons, ima
       )}
       <div className={`relative z-10 max-w-3xl mx-auto text-center ${hasImage ? 'py-20' : ''}`}>
         {label && (
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-6" style={{ color: hasImage ? '#D8B46A' : '#CA9698' }}>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-6" style={{ color: hasImage ? '#D8B46A' : '#3A4A40' }}>
             {label}
           </span>
         )}

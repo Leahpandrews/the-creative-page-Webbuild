@@ -42,7 +42,7 @@ export default function Portfolio() {
       />
       <section ref={capRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-6xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>Capabilities</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Capabilities</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
             What I <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Do.</span>
           </h2>
@@ -69,7 +69,7 @@ export default function Portfolio() {
       </section>
       <section ref={beyondRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>Beyond the Portfolio</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Beyond the Portfolio</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
             Professional <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Experience.</span>
           </h2>
@@ -92,7 +92,7 @@ export default function Portfolio() {
       </section>
       <section ref={credRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
         <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>Credentials</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Credentials</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
             Learning and <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Proof.</span>
           </h2>

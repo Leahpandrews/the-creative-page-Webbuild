@@ -80,7 +80,7 @@ export default function ServicesSection() {
           className="flex items-center gap-4 mb-8"
         >
           <span className="w-8 h-px" style={{ backgroundColor: '#D8B46A' }} />
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase" style={{ color: '#CA9698' }}>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase" style={{ color: '#3A4A40' }}>
             The Creative Portfolio
           </span>
         </motion.div>

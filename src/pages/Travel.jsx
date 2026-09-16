@@ -42,7 +42,7 @@ export default function Travel() {
 
       <section ref={helpRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
         <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>Ways I Can Help</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Ways I Can Help</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
             Let's plan your <span style={{ color: '#CA9698', fontStyle: 'italic' }}>next adventure.</span>
           </h2>
@@ -59,7 +59,7 @@ export default function Travel() {
 
       <section ref={processRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-5xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>The Process</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>The Process</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
             How it <span style={{ color: '#CA9698', fontStyle: 'italic' }}>works.</span>
           </h2>
@@ -77,7 +77,7 @@ export default function Travel() {
 
       <section ref={caseRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
         <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>Travel Case Study</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Travel Case Study</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
             A Remote Caribbean <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Getaway.</span>
           </h2>

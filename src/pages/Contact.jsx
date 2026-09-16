@@ -15,7 +15,7 @@ export default function Contact() {
 
       <section className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-3xl mx-auto text-center">
-          <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>Project Inquiry</span>
+          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Project Inquiry</span>
           <h2 className="font-heading text-3xl md:text-4xl mb-6" style={{ color: '#2C2C2C' }}>
             Have a full project in <span style={{ color: '#CA9698', fontStyle: 'italic' }}>mind?</span>
           </h2>
