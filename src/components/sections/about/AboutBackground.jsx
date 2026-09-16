@@ -40,12 +40,12 @@ export default function AboutBackground({ visible }) {
         transition={{ duration: 0.8, delay: 0.2 }}
         className="relative"
       >
-        <div className="img-zoom relative" style={{ aspectRatio: '4/5', borderRadius: '2px' }}>
+        <div className="img-zoom relative" style={{ aspectRatio: '4/3', borderRadius: '2px' }}>
           <Image
             src="https://media.base44.com/images/public/6a871fb90dda86953672a969/b85f7b270_ChatGPTImageSep16202602_15_20PM.png"
             alt="The first wooden signs Leah made as gifts"
             className="w-full h-full rounded-sm"
-            fittingType="fill"
+            fittingType="fit"
           />
         </div>
         <div
