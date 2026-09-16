@@ -37,7 +37,7 @@ export default function Portfolio() {
         title="Ideas Thoughtfully"
         titleAccent="Brought to Life."
         text="My work often begins with a question, an unfinished thought, or an idea that has not quite found its shape yet. I combine creative direction, strategic thinking, storytelling and hands-on execution to turn those beginnings into brands, products, systems and experiences that feel both meaningful and useful."
-        buttons={[{ label: 'Explore the Work', onClick: () => document.querySelector('#case-studies')?.scrollIntoView({ behavior: 'smooth' }) }, { label: 'View My Resume', href: '#', variant: 'secondary' }]}
+        buttons={[{ label: 'Explore the Work', onClick: () => document.querySelector('#case-studies')?.scrollIntoView({ behavior: 'smooth' }) }, { label: 'View My Resume', href: 'https://media.base44.com/files/public/6a871fb90dda86953672a969/3030ef08a_LPA_FinalResume.docx', variant: 'secondary' }]}
         bg="#EAD6D6"
       />
       <section ref={capRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
@@ -85,7 +85,7 @@ export default function Portfolio() {
             ))}
           </div>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Btn label="View My Resume" href="#" variant="secondary" />
+            <Btn label="View My Resume" href="https://media.base44.com/files/public/6a871fb90dda86953672a969/3030ef08a_LPA_FinalResume.docx" variant="secondary" />
             <Btn label="Connect on LinkedIn" href="https://www.linkedin.com/in/leahpandrews" variant="outline" accent="#688288" />
           </div>
         </div>
@@ -101,7 +101,7 @@ export default function Portfolio() {
               [LEAH TO ADD: Add credential name, issuer, year, and a View Credential link for each credential. Include a downloadable resume and LinkedIn link.]
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Btn label="View My Resume" href="#" variant="secondary" />
+              <Btn label="View My Resume" href="https://media.base44.com/files/public/6a871fb90dda86953672a969/3030ef08a_LPA_FinalResume.docx" variant="secondary" />
               <Btn label="Connect on LinkedIn" href="https://www.linkedin.com/in/leahpandrews" variant="outline" accent="#688288" />
             </div>
           </div>
