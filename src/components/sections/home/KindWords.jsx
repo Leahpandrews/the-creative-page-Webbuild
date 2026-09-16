@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion';
 import TestimonialCard from '@/components/TestimonialCard';
-import Btn from '@/components/Btn';
 import useInView from '@/hooks/useInView';
 
 const testimonials = [
@@ -10,14 +9,16 @@ const testimonials = [
     role: 'Author and Founder, Pages from Joan',
   },
   {
-    quote: '[LEAH TO ADD: Request and add an exact testimonial from the owner of Garland and Grace after receiving permission.]',
-    author: '[LEAH TO ADD]',
-    role: 'Garland and Grace',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/e3f2c75e8_happy-customer-review-1-neutral-800x1000.png',
+    author: 'carly mccomas',
   },
   {
-    quote: '[LEAH TO ADD: Choose two exact Etsy reviews — one about design quality and one about customer experience.]',
-    author: '[LEAH TO ADD]',
-    role: 'Etsy Customer',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/926ee3f17_happy-customer-review-2-neutral-800x1000.png',
+    author: 'Priscilla',
+  },
+  {
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/c84fb2e06_happy-customer-review-3-neutral-800x1000.png',
+    author: 'Rita Brabham',
   },
 ];
 
@@ -25,7 +26,7 @@ export default function KindWords() {
   const [ref, visible] = useInView(0.1);
   return (
     <section ref={ref} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-7xl mx-auto">
         <div className="mb-16 text-center">
           <span className="font-montserrat text-xs tracking-[0.4em] uppercase block mb-4" style={{ color: '#CA9698' }}>
             Kind Words
@@ -34,7 +35,7 @@ export default function KindWords() {
             and Happy <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Customers.</span>
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {testimonials.map((t, i) => (
             <motion.div
               key={i}
@@ -45,9 +46,6 @@ export default function KindWords() {
               <TestimonialCard {...t} />
             </motion.div>
           ))}
-        </div>
-        <div className="text-center">
-          <Btn label="Read More Reviews" href="https://thecreativepagebyla.etsy.com" variant="secondary" />
         </div>
       </div>
     </section>
