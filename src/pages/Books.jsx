@@ -1,0 +1,64 @@
+import PageHero from '@/components/PageHero';
+import BookCard from '@/components/BookCard';
+import CTASection from '@/components/CTASection';
+import { motion } from 'framer-motion';
+import useInView from '@/hooks/useInView';
+
+const books = [
+  {
+    title: 'Color Your Happy',
+    description: 'An inspirational coloring book filled with uplifting quotes, original designs and creative moments designed to spark joy and encourage a little time for yourself.',
+    whoFor: 'Anyone who needs a creative break and a little everyday joy.',
+    format: '[LEAH TO ADD: Format, size, page count]',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/04fbc0b29_ChatGPTImageAug26202604_40_13PM2.png',
+    links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+  },
+  {
+    title: "Let's Travel",
+    description: 'A travel plan and journal created to keep the practical details, favorite moments and future inspiration from every adventure together in one place.',
+    whoFor: 'Travelers who want to plan, remember and dream in one keepsake.',
+    format: '[LEAH TO ADD: Format, size, page count]',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5a6a6a3ad_ChatGPTImageSep2202609_16_40PM.png',
+    links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+  },
+  {
+    title: 'The Hobby Journal',
+    description: 'A flexible, personality-filled home for the ideas, projects, supplies, experiments and beautiful mess behind making things.',
+    whoFor: 'Makers, hobbyists and creative minds who need a place to track it all.',
+    format: '[LEAH TO ADD: Format, size, page count]',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/4aecc165c_ChatGPTImageSep2202609_16_16PM.png',
+    links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+  },
+];
+
+export default function Books() {
+  const [ref, visible] = useInView(0.1);
+  return (
+    <>
+      <PageHero
+        label="Books"
+        title="Books Made for"
+        titleAccent="Real Life."
+        text="Thoughtfully created books designed to inspire creativity, capture meaningful moments, organize the ideas in your head, and make everyday life a little more colorful."
+        bg="#EAD6D6"
+      />
+      <section ref={ref} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
+        <div className="max-w-5xl mx-auto space-y-10">
+          {books.map((book, i) => (
+            <motion.div key={book.title} initial={{ opacity: 0, y: 30 }} animate={visible ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6, delay: i * 0.1 }}>
+              <BookCard {...book} />
+            </motion.div>
+          ))}
+        </div>
+      </section>
+      <CTASection
+        heading="New ideas are always finding their way"
+        headingAccent="onto the page."
+        text="Join the list or follow along for upcoming books and creative projects."
+        buttons={[{ label: 'Follow Along', href: 'https://www.pinterest.com/thecreativepagebyla/', variant: 'secondary' }, { label: 'Join the List', to: '/contact', variant: 'outline', accent: '#CA9698' }]}
+        bg="#2C2C2C"
+        dark
+      />
+    </>
+  );
+}

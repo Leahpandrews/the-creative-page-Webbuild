@@ -1,21 +1,21 @@
-import FloatingNav from '@/components/FloatingNav';
-import HeroSection from '@/components/sections/HeroSection';
-import AboutSection from '@/components/sections/AboutSection';
-import ServicesSection from '@/components/sections/ServicesSection';
-import PortfolioSection from '@/components/sections/PortfolioSection';
-import ContactSection from '@/components/sections/ContactSection';
-import FooterSection from '@/components/sections/FooterSection';
+import Hero from '@/components/sections/home/Hero';
+import AboutPreview from '@/components/sections/home/AboutPreview';
+import VisitorPaths from '@/components/sections/home/VisitorPaths';
+import PortfolioPreview from '@/components/sections/home/PortfolioPreview';
+import CreativePhilosophy from '@/components/sections/home/CreativePhilosophy';
+import KindWords from '@/components/sections/home/KindWords';
+import FinalCTA from '@/components/sections/home/FinalCTA';
 
 export default function Home() {
   return (
-    <div style={{ backgroundColor: '#F6F2F1' }}>
-      <FloatingNav />
-      <HeroSection />
-      <AboutSection />
-      <ServicesSection />
-      <PortfolioSection />
-      <ContactSection />
-      <FooterSection />
-    </div>
+    <>
+      <Hero />
+      <AboutPreview />
+      <VisitorPaths />
+      <PortfolioPreview />
+      <CreativePhilosophy />
+      <KindWords />
+      <FinalCTA />
+    </>
   );
 }
