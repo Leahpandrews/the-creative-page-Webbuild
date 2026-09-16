@@ -29,9 +29,9 @@ export default function Hero() {
             className="font-heading text-5xl md:text-7xl lg:text-[5.5rem] leading-[1.05] mb-6"
             style={{ color: '#2C2C2C', letterSpacing: '-0.02em' }}
           >
-            Where Creativity
+            Where Creativity Meets
             <br />
-            Meets <span style={{ color: '#688288', fontStyle: 'italic' }}>Everyday Life.</span>
+            <span style={{ color: '#688288', fontStyle: 'italic' }}>Everyday Life.</span>
           </motion.h1>
           <motion.div
             initial={{ scaleX: 0 }}
