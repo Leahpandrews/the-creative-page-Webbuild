@@ -2,12 +2,13 @@ import { motion } from 'framer-motion';
 import TestimonialCard from '@/components/TestimonialCard';
 import useInView from '@/hooks/useInView';
 
-const testimonials = [
-  {
-    quote: 'Several months ago, I received an offer that I could not refuse. Seeing me working hard to complete this heart project, our daughter Leah Page Andrews jumped in with this question: \u201CMom, can I be your agent?\u201D I could not say \u201CNo\u201D to this provision from above. For one thing, she is one of the most creative individuals that I know. I definitely needed help, and Leah has always been first in line when her Mama needed support. \u201CLeah, you are so very loved, cherished, and valued. You, and your family mean the world to me. Thank You, Leah, from the bottom of my heart. Your personal touches on this project are everywhere. Mom\u201D',
-    author: 'Joan Walker Page',
-    role: 'Author and Founder, Pages from Joan',
-  },
+const joanTestimonial = {
+  quote: 'Several months ago, I received an offer that I could not refuse. Seeing me working hard to complete this heart project, our daughter Leah Page Andrews jumped in with this question: \u201CMom, can I be your agent?\u201D I could not say \u201CNo\u201D to this provision from above. For one thing, she is one of the most creative individuals that I know. I definitely needed help, and Leah has always been first in line when her Mama needed support. \u201CLeah, you are so very loved, cherished, and valued. You, and your family mean the world to me. Thank You, Leah, from the bottom of my heart. Your personal touches on this project are everywhere. Mom\u201D',
+  author: 'Joan Walker Page',
+  role: 'Author and Founder, Pages from Joan',
+};
+
+const imageReviews = [
   {
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/e3f2c75e8_happy-customer-review-1-neutral-800x1000.png',
     author: 'carly mccomas',
@@ -35,8 +36,8 @@ export default function KindWords() {
             and Happy <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Customers.</span>
           </h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {testimonials.map((t, i) => (
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          {imageReviews.map((t, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, y: 30 }}
@@ -47,6 +48,14 @@ export default function KindWords() {
             </motion.div>
           ))}
         </div>
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={visible ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, delay: 0.3 }}
+          className="mx-auto max-w-3xl"
+        >
+          <TestimonialCard {...joanTestimonial} />
+        </motion.div>
       </div>
     </section>
   );
