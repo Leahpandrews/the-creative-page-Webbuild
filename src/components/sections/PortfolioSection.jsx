@@ -3,51 +3,30 @@ import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
 import { useNavigate } from 'react-router-dom';
 
-const portfolioItems = [
+const works = [
   {
     id: 1,
-    title: 'Brand Identity Systems',
-    category: 'Art & Design',
-    description: 'Complete visual identity packages for lifestyle and creative brands.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/1ca88827c_ChatGPTImageAug26202605_40_59PM1.png',
-    size: 'large',
+    title: 'Brand Strategy and Publishing',
+    category: 'Strategy',
+    description: 'From brand identity systems to published books, cohesive and meaningful stories brought to life across every page and platform.',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/b375a88bc_PagesfromJoanbrandcollage.png',
     accent: '#CA9698',
   },
   {
     id: 2,
-    title: 'Color Your Happy',
-    category: 'Published Work',
-    description: 'A published title celebrating creative living and joyful expression.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/04fbc0b29_ChatGPTImageAug26202604_40_13PM2.png',
-    size: 'small',
+    title: 'Logos, Custom Art and Product Design',
+    category: 'Design',
+    description: 'Original logos, custom artwork, and thoughtfully designed products — from faith-inspired prints to seasonal collections and everything in between.',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/9d4621e40_ChatGPTImageSep16202601_44_26PM.png',
     accent: '#688288',
   },
   {
     id: 3,
-    title: 'Creative Travel Planners',
-    category: 'Let\'s Travel',
-    description: 'Thoughtful itineraries and destination stories from around the world.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/9c11fccca_ChatGPTImageAug26202605_34_53PM1.png',
-    size: 'small',
+    title: 'Idea and Product Development + AI Workflows',
+    category: 'Innovation',
+    description: 'Turning scattered ideas into settled systems — product development, creative journals, and AI-powered workflows that help makers and brands move forward.',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/4af5e2737_ChatGPTImageSep16202601_44_14PM.png',
     accent: '#D8B46A',
-  },
-  {
-    id: 4,
-    title: 'Digital Art Collection',
-    category: 'Etsy Shop',
-    description: 'Premium digital prints, templates, and custom creative works.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/dcb5122fe_ChatGPTImageAug23202610_14_26AM3.png',
-    size: 'large',
-    accent: '#BA928B',
-  },
-  {
-    id: 5,
-    title: 'Happy Hour Haul',
-    category: 'Lifestyle',
-    description: 'Curated product recommendations and lifestyle moments worth sharing.',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/524833658_ChatGPTImageAug26202609_17_47PM.png',
-    size: 'medium',
-    accent: '#7D989C',
   },
 ];
 
@@ -112,189 +91,54 @@ export default function PortfolioSection() {
         </div>
       </div>
 
-      {/* Mosaic Grid */}
+      {/* 3-card grid */}
       <div className="max-w-6xl mx-auto">
-        {/* Row 1: large + small */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
-          {/* Large item */}
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={visible ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.3 }}
-            className="md:col-span-2 relative group img-zoom overflow-hidden rounded-sm"
-            style={{ height: '480px' }}
-            onMouseEnter={() => setHoveredId(1)}
-            onMouseLeave={() => setHoveredId(null)}
-          >
-            <Image
-              src={portfolioItems[0].image}
-              alt={portfolioItems[0].title}
-              className="w-full h-full"
-              fittingType="fill"
-            />
-            <div
-              className="absolute inset-0 transition-opacity duration-500"
-              style={{
-                background: 'linear-gradient(to top, rgba(44,44,44,0.7) 0%, transparent 50%)',
-                opacity: hoveredId === 1 ? 1 : 0.6,
-              }}
-            />
-            <div className="absolute bottom-0 left-0 right-0 p-8 transform transition-transform duration-500"
-              style={{ transform: hoveredId === 1 ? 'translateY(0)' : 'translateY(8px)' }}>
-              <span className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2 block"
-                style={{ color: portfolioItems[0].accent }}>
-                {portfolioItems[0].category}
-              </span>
-              <h3 className="font-heading text-2xl md:text-3xl" style={{ color: '#F6F2F1' }}>
-                {portfolioItems[0].title}
-              </h3>
-              {hoveredId === 1 && (
-                <p className="font-montserrat text-sm mt-2" style={{ color: 'rgba(246,242,241,0.8)' }}>
-                  {portfolioItems[0].description}
-                </p>
-              )}
-            </div>
-          </motion.div>
-
-          {/* Small item */}
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={visible ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="relative group img-zoom overflow-hidden rounded-sm"
-            style={{ height: '480px' }}
-            onMouseEnter={() => setHoveredId(2)}
-            onMouseLeave={() => setHoveredId(null)}
-          >
-            <Image
-              src={portfolioItems[1].image}
-              alt={portfolioItems[1].title}
-              className="w-full h-full"
-              fittingType="fill"
-            />
-            <div
-              className="absolute inset-0 transition-opacity duration-500"
-              style={{
-                background: 'linear-gradient(to top, rgba(44,44,44,0.7) 0%, transparent 50%)',
-                opacity: hoveredId === 2 ? 1 : 0.6,
-              }}
-            />
-            <div className="absolute bottom-0 left-0 right-0 p-6 transform transition-transform duration-500"
-              style={{ transform: hoveredId === 2 ? 'translateY(0)' : 'translateY(8px)' }}>
-              <span className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2 block"
-                style={{ color: portfolioItems[1].accent }}>
-                {portfolioItems[1].category}
-              </span>
-              <h3 className="font-heading text-xl" style={{ color: '#F6F2F1' }}>
-                {portfolioItems[1].title}
-              </h3>
-            </div>
-          </motion.div>
-        </div>
-
-        {/* Row 2: small + small + large */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {/* Small item */}
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={visible ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.5 }}
-            className="relative group img-zoom overflow-hidden rounded-sm"
-            style={{ height: '360px' }}
-            onMouseEnter={() => setHoveredId(3)}
-            onMouseLeave={() => setHoveredId(null)}
-          >
-            <Image
-              src={portfolioItems[2].image}
-              alt={portfolioItems[2].title}
-              className="w-full h-full"
-              fittingType="fill"
-            />
-            <div
-              className="absolute inset-0 transition-opacity duration-500"
-              style={{
-                background: 'linear-gradient(to top, rgba(44,44,44,0.7) 0%, transparent 50%)',
-                opacity: hoveredId === 3 ? 1 : 0.6,
-              }}
-            />
-            <div className="absolute bottom-0 left-0 right-0 p-6">
-              <span className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2 block"
-                style={{ color: portfolioItems[2].accent }}>
-                {portfolioItems[2].category}
-              </span>
-              <h3 className="font-heading text-xl" style={{ color: '#F6F2F1' }}>
-                {portfolioItems[2].title}
-              </h3>
-            </div>
-          </motion.div>
-
-          {/* Medium item */}
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={visible ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.6 }}
-            className="relative group img-zoom overflow-hidden rounded-sm"
-            style={{ height: '360px' }}
-            onMouseEnter={() => setHoveredId(5)}
-            onMouseLeave={() => setHoveredId(null)}
-          >
-            <Image
-              src={portfolioItems[4].image}
-              alt={portfolioItems[4].title}
-              className="w-full h-full"
-              fittingType="fill"
-            />
-            <div
-              className="absolute inset-0 transition-opacity duration-500"
-              style={{
-                background: 'linear-gradient(to top, rgba(44,44,44,0.7) 0%, transparent 50%)',
-                opacity: hoveredId === 5 ? 1 : 0.6,
-              }}
-            />
-            <div className="absolute bottom-0 left-0 right-0 p-6">
-              <span className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2 block"
-                style={{ color: portfolioItems[4].accent }}>
-                {portfolioItems[4].category}
-              </span>
-              <h3 className="font-heading text-xl" style={{ color: '#F6F2F1' }}>
-                {portfolioItems[4].title}
-              </h3>
-            </div>
-          </motion.div>
-
-          {/* Large item */}
-          <motion.div
-            initial={{ opacity: 0, y: 40 }}
-            animate={visible ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.8, delay: 0.7 }}
-            className="relative group img-zoom overflow-hidden rounded-sm"
-            style={{ height: '360px' }}
-            onMouseEnter={() => setHoveredId(4)}
-            onMouseLeave={() => setHoveredId(null)}
-          >
-            <Image
-              src={portfolioItems[3].image}
-              alt={portfolioItems[3].title}
-              className="w-full h-full"
-              fittingType="fill"
-            />
-            <div
-              className="absolute inset-0 transition-opacity duration-500"
-              style={{
-                background: 'linear-gradient(to top, rgba(44,44,44,0.7) 0%, transparent 50%)',
-                opacity: hoveredId === 4 ? 1 : 0.6,
-              }}
-            />
-            <div className="absolute bottom-0 left-0 right-0 p-6">
-              <span className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2 block"
-                style={{ color: portfolioItems[3].accent }}>
-                {portfolioItems[3].category}
-              </span>
-              <h3 className="font-heading text-xl" style={{ color: '#F6F2F1' }}>
-                {portfolioItems[3].title}
-              </h3>
-            </div>
-          </motion.div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {works.map((work, i) => (
+            <motion.div
+              key={work.id}
+              initial={{ opacity: 0, y: 40 }}
+              animate={visible ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.7, delay: i * 0.15 }}
+              className="relative group img-zoom overflow-hidden rounded-sm"
+              style={{ height: '440px' }}
+              onMouseEnter={() => setHoveredId(work.id)}
+              onMouseLeave={() => setHoveredId(null)}
+            >
+              <Image
+                src={work.image}
+                alt={work.title}
+                className="w-full h-full"
+                fittingType="fill"
+              />
+              <div
+                className="absolute inset-0 transition-opacity duration-500"
+                style={{
+                  background: 'linear-gradient(to top, rgba(44,44,44,0.75) 0%, transparent 55%)',
+                  opacity: hoveredId === work.id ? 1 : 0.7,
+                }}
+              />
+              <div
+                className="absolute bottom-0 left-0 right-0 p-7 transform transition-transform duration-500"
+                style={{ transform: hoveredId === work.id ? 'translateY(0)' : 'translateY(8px)' }}
+              >
+                <span
+                  className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2 block"
+                  style={{ color: work.accent }}
+                >
+                  {work.category}
+                </span>
+                <h3 className="font-heading text-xl md:text-2xl leading-snug" style={{ color: '#F6F2F1' }}>
+                  {work.title}
+                </h3>
+                {hoveredId === work.id && (
+                  <p className="font-montserrat text-sm mt-3" style={{ color: 'rgba(246,242,241,0.85)', lineHeight: '1.7' }}>
+                    {work.description}
+                  </p>
+                )}
+              </div>
+            </motion.div>
+          ))}
         </div>
       </div>
 
@@ -302,7 +146,7 @@ export default function PortfolioSection() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={visible ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8, delay: 0.9 }}
+        transition={{ duration: 0.8, delay: 0.6 }}
         className="text-center mt-16"
       >
         <button
