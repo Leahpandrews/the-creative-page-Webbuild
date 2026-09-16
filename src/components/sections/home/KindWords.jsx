@@ -5,7 +5,7 @@ import useInView from '@/hooks/useInView';
 
 const testimonials = [
   {
-    quote: '[LEAH TO ADD: Add an exact testimonial from Joan about the Pages from Joan transformation.]',
+    quote: 'Several months ago, I received an offer that I could not refuse. Seeing me working hard to complete this heart project, our daughter Leah Page Andrews jumped in with this question: \u201CMom, can I be your agent?\u201D I could not say \u201CNo\u201D to this provision from above. For one thing, she is one of the most creative individuals that I know. I definitely needed help, and Leah has always been first in line when her Mama needed support. \u201CLeah, you are so very loved, cherished, and valued. You, and your family mean the world to me. Thank You, Leah, from the bottom of my heart. Your personal touches on this project are everywhere. Mom\u201D',
     author: 'Joan Walker Page',
     role: 'Author and Founder, Pages from Joan',
   },
