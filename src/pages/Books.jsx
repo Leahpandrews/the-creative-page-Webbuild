@@ -26,7 +26,7 @@ const books = [
     description: 'A flexible, personality-filled home for the ideas, projects, supplies, experiments and beautiful mess behind making things.',
     whoFor: 'Makers, hobbyists and creative minds who need a place to track it all.',
     format: '[LEAH TO ADD: Format, size, page count]',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/4aecc165c_ChatGPTImageSep2202609_16_16PM.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5915d3284_ChatGPTImageSep16202601_44_14PM.png',
     links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
   },
 ];
