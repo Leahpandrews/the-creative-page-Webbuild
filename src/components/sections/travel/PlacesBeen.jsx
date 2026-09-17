@@ -14,6 +14,7 @@ const places = [
   { id: 8, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/4961eb1a9_IMG_8571.JPG', name: 'Cancun, Mexico' },
   { id: 9, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/ff5d48f8a_IMG_8389.png', name: 'Telluride, Colorado' },
   { id: 10, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/bc6fefe34_IMG_8239.png', name: 'Disney World' },
+  { id: 11, image: '', name: '' },
 ];
 
 export default function PlacesBeen() {
@@ -53,14 +54,14 @@ export default function PlacesBeen() {
         A Few Places <span className="inline-block whitespace-nowrap" style={{ color: '#688288', fontStyle: 'italic' }}>I've Been.</span>
       </motion.h2>
 
-      <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-4">
+      <div className="max-w-6xl mx-auto flex flex-wrap justify-center gap-4">
         {places.map((p, i) => (
           <motion.div
             key={p.id}
             initial={{ opacity: 0, y: 30 }}
             animate={visible ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: i * 0.08 }}
-            className="relative rounded-sm overflow-hidden img-zoom"
+            className="relative rounded-sm overflow-hidden img-zoom w-[calc(50%-0.5rem)] md:w-[calc(25%-0.75rem)]"
             style={{ aspectRatio: '1/1', backgroundColor: '#EAD6D6', border: '1px dashed #CA9698' }}
           >
             {p.image ? (
