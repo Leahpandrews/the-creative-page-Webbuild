@@ -41,8 +41,8 @@ export default function AboutPreview() {
         >
           <div className="img-zoom rounded" style={{ aspectRatio: '3/4' }}>
             <Image
-              src="https://media.base44.com/images/public/6a871fb90dda86953672a969/877d93a67_ChatGPTImageAug26202604_10_23PM.png"
-              alt="Leah at her desk drawing in a sketchbook"
+              src="https://media.base44.com/images/public/6a871fb90dda86953672a969/35a4812b2_ChatGPTImageSep17202610_49_07AM.png"
+              alt="Leah at her desk writing in a notebook"
               className="w-full h-full"
               fittingType="fill"
             />
