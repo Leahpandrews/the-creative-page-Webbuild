@@ -7,7 +7,7 @@ const places = [
   { id: 1, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/1a42ef4b7_IMG_0047.jpg', name: 'Antigua, Devils Bridge' },
   { id: 2, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/212ee3436_IMG_6325.JPG', name: 'Bud Light Brewery, St. Louis, MO' },
   { id: 3, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/fa88d909f_IMG_1522.JPG', name: 'Sea Island, Georgia' },
-  { id: 4, image: '', name: '' },
+  { id: 4, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/04f73f849_IMG_1554.png', name: 'Turks and Caicos' },
   { id: 5, image: '', name: '' },
   { id: 6, image: '', name: '' },
 ];
