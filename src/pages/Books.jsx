@@ -18,7 +18,7 @@ const books = [
     description: 'A travel plan and journal created to keep the practical details, favorite moments and future inspiration from every adventure together in one place.',
     whoFor: 'Travelers who want to plan, remember and dream in one keepsake.',
     format: '[LEAH TO ADD: Format, size, page count]',
-    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5a6a6a3ad_ChatGPTImageSep2202609_16_40PM.png',
+    image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/a7fc35a28_ChatGPTImageAug26202605_34_53PM1.png',
     links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
   },
   {
