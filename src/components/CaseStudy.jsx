@@ -47,7 +47,7 @@ export default function CaseStudy({ data, index }) {
       </div>
       {data.image && (
         <div className="mt-10 rounded overflow-hidden img-zoom" style={{ aspectRatio: '16/9', maxWidth: '320px' }}>
-          <Image src={data.image} alt={data.title} className="w-full h-full" fittingType="fill" />
+          <Image src={data.image} alt={data.title} className="w-full h-full" fittingType="fit" style={data.transparentBg ? { mixBlendMode: 'multiply' } : undefined} />
         </div>
       )}
     </motion.div>
