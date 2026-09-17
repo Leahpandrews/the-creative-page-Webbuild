@@ -3,8 +3,14 @@ import { motion } from 'framer-motion';
 import { Image } from '@/components/ui/image';
 import { Camera } from 'lucide-react';
 
-// Replace these with real image URLs + names when ready
-const places = Array.from({ length: 6 }, (_, i) => ({ id: i + 1, image: '', name: '' }));
+const places = [
+  { id: 1, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/1a42ef4b7_IMG_0047.jpg', name: 'Antigua, Devils Bridge' },
+  { id: 2, image: '', name: '' },
+  { id: 3, image: '', name: '' },
+  { id: 4, image: '', name: '' },
+  { id: 5, image: '', name: '' },
+  { id: 6, image: '', name: '' },
+];
 
 export default function PlacesBeen() {
   const [visible, setVisible] = useState(false);
@@ -54,7 +60,14 @@ export default function PlacesBeen() {
             style={{ aspectRatio: '1/1', backgroundColor: '#EAD6D6', border: '1px dashed #CA9698' }}
           >
             {p.image ? (
-              <Image src={p.image} alt={p.name || `Place ${p.id}`} className="w-full h-full" fittingType="fill" />
+              <>
+                <Image src={p.image} alt={p.name || `Place ${p.id}`} className="w-full h-full" fittingType="fill" />
+                <div className="absolute inset-0 flex items-end" style={{ background: 'linear-gradient(to top, rgba(44,44,44,0.6) 0%, transparent 60%)' }}>
+                  <span className="font-montserrat text-xs md:text-sm tracking-[0.15em] uppercase px-4 py-3" style={{ color: '#F6F2F1' }}>
+                    {p.name}
+                  </span>
+                </div>
+              </>
             ) : (
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-2" style={{ color: '#688288' }}>
                 <Camera className="w-8 h-8" style={{ opacity: 0.5 }} />
