@@ -13,7 +13,7 @@ export default function AboutPreview() {
           animate={visible ? { opacity: 1, x: 0 } : {}}
           transition={{ duration: 0.8 }}
         >
-          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>
+          <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>
             Meet the Mind
           </span>
           <h2 className="font-heading text-4xl md:text-5xl mb-6" style={{ color: '#2C2C2C' }}>

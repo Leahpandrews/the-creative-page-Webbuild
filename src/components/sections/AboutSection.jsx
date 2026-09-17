@@ -42,7 +42,7 @@ export default function AboutSection() {
         className="flex items-center gap-4 mb-20"
       >
         <span className="w-8 h-px" style={{ backgroundColor: '#D8B46A' }} />
-        <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase" style={{ color: '#3A4A40' }}>
+        <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase" style={{ color: '#3A4A40' }}>
           The Story
         </span>
       </motion.div>

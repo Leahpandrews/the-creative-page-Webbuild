@@ -52,7 +52,7 @@ export default function AboutBackground({ visible }) {
           className="absolute -bottom-5 -left-5 px-5 py-3 rounded-sm hidden md:block"
           style={{ backgroundColor: '#EAD6D6', border: '1px solid #CA9698' }}
         >
-          <span className="font-heading text-lg italic" style={{ color: '#CA9698' }}>
+          <span className="font-heading text-lg italic" style={{ color: '#2C2C2C' }}>
             The first wooden signs I made as gifts
           </span>
         </div>

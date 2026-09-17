@@ -57,7 +57,7 @@ export default function WorkWithMe() {
       />
       <section ref={servicesRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-5xl mx-auto">
-          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Services</span>
+          <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Services</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
             What I Can <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Help With.</span>
           </h2>
@@ -82,7 +82,7 @@ export default function WorkWithMe() {
       </section>
       <section ref={stepsRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
         <div className="max-w-5xl mx-auto">
-          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>How It Works</span>
+          <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>How It Works</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
             The <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Process.</span>
           </h2>
@@ -99,7 +99,7 @@ export default function WorkWithMe() {
       </section>
       <section id="inquiry" className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-3xl mx-auto">
-          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4 text-center" style={{ color: '#3A4A40' }}>Project Inquiry</span>
+          <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4 text-center" style={{ color: '#3A4A40' }}>Project Inquiry</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-4 text-center" style={{ color: '#2C2C2C' }}>
             Tell Me About Your <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Project.</span>
           </h2>

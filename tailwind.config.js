@@ -76,8 +76,12 @@ module.exports = {
   			body: ['Montserrat', 'ui-sans-serif', 'system-ui', 'sans-serif'],
   			display: ['Cormorant SC', 'Georgia', 'serif'],
   			mono: ['var(--font-mono)']
-  		},
-  		keyframes: {
+  			},
+  			fontSize: {
+  			'xs': ['1rem', '1rem'],
+  			'sm': ['1rem', '1.25rem']
+  			},
+  			keyframes: {
   			'accordion-down': {
   				from: { height: '0' },
   				to: { height: 'var(--radix-accordion-content-height)' }

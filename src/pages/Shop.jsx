@@ -26,7 +26,7 @@ export default function Shop() {
       />
       <section ref={ref} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
         <div className="max-w-6xl mx-auto">
-          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Featured Collections</span>
+          <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Featured Collections</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
             A Few <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Favorites.</span>
           </h2>

@@ -7,7 +7,7 @@ export default function CTASection({ label, heading, headingAccent, text, button
     <section ref={ref} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: bg }}>
       <div className="max-w-3xl mx-auto text-center">
         {label && (
-          <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase block mb-6" style={{ color: dark ? '#D8B46A' : '#3A4A40' }}>
+          <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-6" style={{ color: dark ? '#D8B46A' : '#3A4A40' }}>
             {label}
           </span>
         )}

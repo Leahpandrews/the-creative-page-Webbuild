@@ -28,7 +28,7 @@ export default function PlacesBeen() {
         className="flex items-center gap-4 mb-6"
       >
         <span className="w-8 h-px" style={{ backgroundColor: '#D8B46A' }} />
-        <span className="font-montserrat text-[13px] tracking-[0.4em] uppercase" style={{ color: '#3A4A40' }}>
+        <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase" style={{ color: '#3A4A40' }}>
           The Travel Journal
         </span>
       </motion.div>
@@ -56,9 +56,9 @@ export default function PlacesBeen() {
             {p.image ? (
               <Image src={p.image} alt={p.name || `Place ${p.id}`} className="w-full h-full" fittingType="fill" />
             ) : (
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2" style={{ color: '#CA9698' }}>
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-2" style={{ color: '#688288' }}>
                 <Camera className="w-8 h-8" style={{ opacity: 0.5 }} />
-                <span className="font-montserrat text-[10px] md:text-xs tracking-widest uppercase" style={{ opacity: 0.6 }}>
+                <span className="font-montserrat text-[16px] tracking-widest uppercase" style={{ opacity: 0.6 }}>
                   Photo Coming Soon
                 </span>
               </div>
