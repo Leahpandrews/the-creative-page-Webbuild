@@ -44,7 +44,7 @@ export default function Travel() {
         <div className="max-w-4xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Ways I Can Help</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
-            Let's plan your <span style={{ color: '#CA9698', fontStyle: 'italic' }}>next adventure.</span>
+            Let's plan your <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>next adventure.</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {waysToHelp.map((way, i) => (
@@ -61,7 +61,7 @@ export default function Travel() {
         <div className="max-w-5xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>The Process</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
-            How it <span style={{ color: '#CA9698', fontStyle: 'italic' }}>works.</span>
+            How it <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>works.</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {processSteps.map((step, i) => (
@@ -79,7 +79,7 @@ export default function Travel() {
         <div className="max-w-4xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Travel Case Study</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-            A Remote Caribbean <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Getaway.</span>
+            A Remote Caribbean <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Getaway.</span>
           </h2>
           <motion.p initial={{ opacity: 0 }} animate={caseVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6 }} className="font-montserrat text-base mb-6" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
             A custom group itinerary bringing cruise details, pre-trip accommodations, flights, excursions, recommendations and important documents together in one clear, shareable resource.

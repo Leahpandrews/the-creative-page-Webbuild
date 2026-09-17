@@ -28,7 +28,7 @@ export default function Shop() {
         <div className="max-w-6xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Featured Collections</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
-            A Few <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Favorites.</span>
+            A Few <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Favorites.</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {collections.map((c, i) => (

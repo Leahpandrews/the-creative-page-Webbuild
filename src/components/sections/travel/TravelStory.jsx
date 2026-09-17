@@ -37,7 +37,7 @@ export default function TravelStory() {
           style={{ color: '#2C2C2C' }}
         >
           Why traveling is important and can actually save your life, relationships and your{' '}
-          <span style={{ color: '#CA9698', fontStyle: 'italic' }}>soul.</span>
+          <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>soul.</span>
         </motion.h2>
 
         <div className="space-y-5">

@@ -44,7 +44,7 @@ export default function Portfolio() {
         <div className="max-w-6xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Capabilities</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
-            What I <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Do.</span>
+            What I <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Do.</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {capabilities.map((cap, i) => (
@@ -71,7 +71,7 @@ export default function Portfolio() {
         <div className="max-w-4xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Beyond the Portfolio</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-            Professional <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Experience.</span>
+            Professional <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Experience.</span>
           </h2>
           <p className="font-montserrat text-base mb-8" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
             My work is also shaped by more than twelve years of experience across healthcare, provider recruitment, enterprise technology, operations and change. I have led and supported complex system implementations, developed scalable workflows, introduced practical AI solutions, and worked closely with leaders, users, clients and candidates across high-stakes environments.
@@ -94,7 +94,7 @@ export default function Portfolio() {
         <div className="max-w-4xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Credentials</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-            Learning and <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Proof.</span>
+            Learning and <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Proof.</span>
           </h2>
           <div className="p-8 rounded" style={{ backgroundColor: '#FFFFFF', boxShadow: '0 4px 24px rgba(202,150,152,0.06)' }}>
             <p className="font-montserrat text-sm mb-6" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>

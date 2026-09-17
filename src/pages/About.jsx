@@ -74,7 +74,7 @@ export default function About() {
           <div>
             <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>My Story</span>
             <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-              How it all <span style={{ color: '#CA9698', fontStyle: 'italic' }}>came together.</span>
+              How it all <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>came together.</span>
             </h2>
             <div className="space-y-5">
               <motion.p initial={{ opacity: 0 }} animate={storyVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
@@ -105,7 +105,7 @@ export default function About() {
       <section ref={factsRef} className="py-20 md:py-24 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#CA9698' }}>
         <div className="max-w-5xl mx-auto">
           <motion.div initial={{ opacity: 0, y: 20 }} animate={factsVisible ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6 }} className="text-center mb-12">
-            <h2 className="font-heading text-3xl md:text-4xl mb-2" style={{ color: '#F6F2F1' }}>Fun <span style={{ fontStyle: 'italic' }}>Facts.</span></h2>
+            <h2 className="font-heading text-3xl md:text-4xl mb-2" style={{ color: '#F6F2F1' }}>Fun <span className="inline-block whitespace-nowrap" style={{ fontStyle: 'italic' }}>Facts.</span></h2>
             <div className="w-12 h-px mx-auto" style={{ backgroundColor: '#D8B46A' }} />
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4">
@@ -123,7 +123,7 @@ export default function About() {
         <div className="max-w-5xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>What I Bring</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
-            To a <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Project.</span>
+            To a <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Project.</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {whatIBring.map((item, i) => (
@@ -140,7 +140,7 @@ export default function About() {
         <div className="max-w-4xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>The Many Pages</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-            of <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Leah.</span>
+            of <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Leah.</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-8">
             {manyPages.map((page, i) => (
@@ -160,7 +160,7 @@ export default function About() {
         <div className="max-w-4xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Professional Perspective</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-            Beyond the <span style={{ color: '#CA9698', fontStyle: 'italic' }}>creative work.</span>
+            Beyond the <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>creative work.</span>
           </h2>
           <div className="space-y-5">
             <motion.p initial={{ opacity: 0 }} animate={proVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6 }} className="font-montserrat text-base" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>

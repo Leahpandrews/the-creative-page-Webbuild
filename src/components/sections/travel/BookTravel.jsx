@@ -29,7 +29,7 @@ export default function BookTravel() {
             Let's Go Somewhere
           </span>
           <h2 className="font-heading text-3xl md:text-5xl mb-6" style={{ color: '#F6F2F1' }}>
-            Book <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Travel.</span>
+            Book <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Travel.</span>
           </h2>
           <div className="w-12 h-px mx-auto mb-8" style={{ backgroundColor: '#D8B46A' }} />
           <p className="font-montserrat text-base mb-10 max-w-xl mx-auto" style={{ color: '#BA928B', lineHeight: '1.8' }}>

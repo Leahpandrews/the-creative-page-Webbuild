@@ -11,7 +11,7 @@ export default function AboutBackground({ visible }) {
         transition={{ duration: 0.8 }}
       >
         <h3 className="font-heading text-3xl md:text-4xl mb-2" style={{ color: '#2C2C2C' }}>
-          A Little <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Background.</span>
+          A Little <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Background.</span>
         </h3>
         <div className="w-12 h-px mb-8" style={{ backgroundColor: '#D8B46A' }} />
 

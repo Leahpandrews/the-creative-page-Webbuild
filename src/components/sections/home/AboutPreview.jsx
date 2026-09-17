@@ -17,7 +17,7 @@ export default function AboutPreview() {
             Meet the Mind
           </span>
           <h2 className="font-heading text-4xl md:text-5xl mb-6" style={{ color: '#2C2C2C' }}>
-            Behind the <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Page.</span>
+            Behind the <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Page.</span>
           </h2>
           <div className="w-12 h-px mb-8" style={{ backgroundColor: '#D8B46A' }} />
           <p className="font-montserrat text-base mb-5" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>

@@ -31,7 +31,7 @@ export default function Hero() {
           >
             Where Creativity Meets
             <br />
-            <span style={{ color: '#688288', fontStyle: 'italic' }}>Everyday Life.</span>
+            <span className="inline-block whitespace-nowrap" style={{ color: '#688288', fontStyle: 'italic' }}>Everyday Life.</span>
           </motion.h1>
           <motion.div
             initial={{ scaleX: 0 }}

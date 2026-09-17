@@ -14,7 +14,7 @@ export default function CreativePhilosophy() {
           className="font-heading text-3xl md:text-5xl mb-8"
           style={{ color: '#2C2C2C' }}
         >
-          You Do Not Need a <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Perfect Brief.</span>
+          You Do Not Need a <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Perfect Brief.</span>
         </motion.h2>
         <div className="w-12 h-px mx-auto mb-8" style={{ backgroundColor: '#D8B46A' }} />
         <motion.p

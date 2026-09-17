@@ -58,7 +58,7 @@ export default function VisitorPaths() {
           <h2 className="font-heading text-4xl md:text-6xl mb-6" style={{ color: '#2C2C2C' }}>
             There's More Than One Way to
             <br />
-            <span style={{ color: '#688288', fontStyle: 'italic' }}>Turn the Page.</span>
+            <span className="inline-block whitespace-nowrap" style={{ color: '#688288', fontStyle: 'italic' }}>Turn the Page.</span>
           </h2>
           <p className="font-montserrat text-base max-w-2xl" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
             Whether you're here to find your next favorite book, shop an original design, bring an idea to life,

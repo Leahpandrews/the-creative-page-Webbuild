@@ -40,7 +40,7 @@ export default function PlacesBeen() {
         className="font-heading text-3xl md:text-5xl mb-12"
         style={{ color: '#2C2C2C' }}
       >
-        A Few Places <span style={{ color: '#688288', fontStyle: 'italic' }}>I've Been.</span>
+        A Few Places <span className="inline-block whitespace-nowrap" style={{ color: '#688288', fontStyle: 'italic' }}>I've Been.</span>
       </motion.h2>
 
       <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-4">

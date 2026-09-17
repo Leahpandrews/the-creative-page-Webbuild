@@ -12,7 +12,7 @@ export default function CTASection({ label, heading, headingAccent, text, button
           </span>
         )}
         <h2 className="font-heading text-3xl md:text-5xl mb-6" style={{ color: dark ? '#F6F2F1' : '#2C2C2C' }}>
-          {heading} {headingAccent && <span style={{ color: dark ? '#D8B46A' : '#CA9698', fontStyle: 'italic' }}>{headingAccent}</span>}
+          {heading} {headingAccent && <span className="inline-block whitespace-nowrap" style={{ color: dark ? '#D8B46A' : '#CA9698', fontStyle: 'italic' }}>{headingAccent}</span>}
         </h2>
         {text && (
           <p className="font-montserrat text-base mb-10 max-w-xl mx-auto" style={{ color: dark ? 'rgba(246,242,241,0.8)' : '#5E5E5E', lineHeight: '1.8' }}>

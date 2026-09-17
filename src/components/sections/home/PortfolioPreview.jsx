@@ -48,7 +48,7 @@ export default function PortfolioPreview() {
             The Creative Portfolio
           </span>
           <h2 className="font-heading text-4xl md:text-6xl mb-6" style={{ color: '#2C2C2C' }}>
-            A Few Favorite <span style={{ color: '#688288', fontStyle: 'italic' }}>Pages.</span>
+            A Few Favorite <span className="inline-block whitespace-nowrap" style={{ color: '#688288', fontStyle: 'italic' }}>Pages.</span>
           </h2>
           <p className="font-montserrat text-base max-w-2xl" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
             A closer look at the ideas, stories and strategies behind selected brands, products and experiences.

@@ -33,7 +33,7 @@ export default function KindWords() {
             Kind Words
           </span>
           <h2 className="font-heading text-4xl md:text-5xl" style={{ color: '#2C2C2C' }}>
-            and Happy <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Customers.</span>
+            and Happy <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Customers.</span>
           </h2>
         </div>
         <motion.div

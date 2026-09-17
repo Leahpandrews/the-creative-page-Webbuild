@@ -59,7 +59,7 @@ export default function WorkWithMe() {
         <div className="max-w-5xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Services</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
-            What I Can <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Help With.</span>
+            What I Can <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Help With.</span>
           </h2>
           <div className="space-y-8">
             {services.map((s, i) => (
@@ -84,7 +84,7 @@ export default function WorkWithMe() {
         <div className="max-w-5xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>How It Works</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-12" style={{ color: '#2C2C2C' }}>
-            The <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Process.</span>
+            The <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Process.</span>
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             {steps.map((step, i) => (
@@ -101,7 +101,7 @@ export default function WorkWithMe() {
         <div className="max-w-3xl mx-auto">
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4 text-center" style={{ color: '#3A4A40' }}>Project Inquiry</span>
           <h2 className="font-heading text-3xl md:text-5xl mb-4 text-center" style={{ color: '#2C2C2C' }}>
-            Tell Me About Your <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Project.</span>
+            Tell Me About Your <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Project.</span>
           </h2>
           <p className="font-montserrat text-sm text-center mb-10 max-w-xl mx-auto" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
             Share what you're imagining, what you know so far, and where you feel stuck. We'll figure out the next page together.

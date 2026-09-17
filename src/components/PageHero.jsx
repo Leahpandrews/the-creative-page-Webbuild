@@ -23,7 +23,7 @@ export default function PageHero({ label, title, titleAccent, text, buttons, ima
           </span>
         )}
         <h1 className="font-heading text-4xl md:text-6xl mb-6" style={{ color: hasImage ? '#F6F2F1' : '#2C2C2C' }}>
-          {title} {titleAccent && <span style={{ color: hasImage ? '#D8B46A' : '#CA9698', fontStyle: 'italic' }}>{titleAccent}</span>}
+          {title} {titleAccent && <span className="inline-block whitespace-nowrap" style={{ color: hasImage ? '#D8B46A' : '#CA9698', fontStyle: 'italic' }}>{titleAccent}</span>}
         </h1>
         {text && (
           <p className="font-montserrat text-base md:text-lg max-w-xl mx-auto mb-10" style={{ color: hasImage ? 'rgba(246,242,241,0.85)' : '#5E5E5E', lineHeight: '1.8' }}>

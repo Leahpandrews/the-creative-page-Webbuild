@@ -32,7 +32,7 @@ export default function AboutFunFacts({ visible }) {
         className="text-center mb-12"
       >
         <h3 className="font-heading text-3xl md:text-4xl mb-2" style={{ color: '#F6F2F1' }}>
-          Fun <span style={{ fontStyle: 'italic' }}>Facts.</span>
+          Fun <span className="inline-block whitespace-nowrap" style={{ fontStyle: 'italic' }}>Facts.</span>
         </h3>
         <div className="w-12 h-px mx-auto" style={{ backgroundColor: '#D8B46A' }} />
       </motion.div>

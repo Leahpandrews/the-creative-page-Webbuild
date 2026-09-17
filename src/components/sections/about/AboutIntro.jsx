@@ -37,7 +37,7 @@ export default function AboutIntro({ visible }) {
         className="lg:col-span-3"
       >
         <h2 className="font-heading text-4xl md:text-5xl mb-2" style={{ color: '#2C2C2C' }}>
-          About <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Me.</span>
+          About <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Me.</span>
         </h2>
         <div className="w-12 h-px mb-8" style={{ backgroundColor: '#D8B46A' }} />
 

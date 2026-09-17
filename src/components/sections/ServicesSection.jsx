@@ -95,7 +95,7 @@ export default function ServicesSection() {
           >
             A few favorite
             <br />
-            <span style={{ color: '#688288', fontStyle: 'italic' }}>Pages.</span>
+            <span className="inline-block whitespace-nowrap" style={{ color: '#688288', fontStyle: 'italic' }}>Pages.</span>
           </motion.h2>
 
           <motion.p

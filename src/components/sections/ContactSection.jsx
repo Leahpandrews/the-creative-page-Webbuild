@@ -97,7 +97,7 @@ export default function ContactSection() {
         >
           Let's Write
           <br />
-          <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Something.</span>
+          <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Something.</span>
         </motion.h2>
       </div>
 

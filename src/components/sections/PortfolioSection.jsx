@@ -76,7 +76,7 @@ export default function PortfolioSection() {
           >
             Selected
             <br />
-            <span style={{ color: '#688288', fontStyle: 'italic' }}>Works.</span>
+            <span className="inline-block whitespace-nowrap" style={{ color: '#688288', fontStyle: 'italic' }}>Works.</span>
           </motion.h2>
 
           <motion.p

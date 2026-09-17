@@ -67,7 +67,7 @@ export default function AboutBrandStory({ visible }) {
         transition={{ duration: 0.8, delay: 0.2 }}
       >
         <h3 className="font-heading text-2xl md:text-3xl mb-2 whitespace-nowrap" style={{ color: '#2C2C2C' }}>
-          The Name &amp; How the Brand <span style={{ color: '#CA9698', fontStyle: 'italic' }}>Was Born.</span>
+          The Name &amp; How the Brand <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Was Born.</span>
         </h3>
         <div className="w-12 h-px mb-8" style={{ backgroundColor: '#D8B46A' }} />
 
