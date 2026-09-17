@@ -3,10 +3,10 @@ import Btn from './Btn';
 
 const inputStyle = {
   backgroundColor: '#F6F2F1', border: '1px solid #EAD6D6', borderRadius: '6px',
-  padding: '12px 16px', fontFamily: 'Montserrat, sans-serif', fontSize: '16px', width: '100%', color: '#2C2C2C',
+  padding: '12px 16px', fontFamily: 'Montserrat, sans-serif', fontSize: '14px', width: '100%', color: '#2C2C2C',
 };
 const labelStyle = {
-  fontFamily: 'Montserrat, sans-serif', fontSize: '16px', letterSpacing: '0.15em',
+  fontFamily: 'Montserrat, sans-serif', fontSize: '12px', letterSpacing: '0.15em',
   textTransform: 'uppercase', color: '#BA928B', fontWeight: 500, marginBottom: '6px', display: 'block',
 };
 const services = ['Brand Strategy and Identity', 'Books and Publishing', 'Websites and Digital Experiences', 'Custom Art and Creative Projects', 'Product and Collection Development', 'Not sure yet'];

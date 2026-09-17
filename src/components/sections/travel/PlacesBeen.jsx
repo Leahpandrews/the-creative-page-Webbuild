@@ -58,7 +58,7 @@ export default function PlacesBeen() {
             ) : (
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-2" style={{ color: '#688288' }}>
                 <Camera className="w-8 h-8" style={{ opacity: 0.5 }} />
-                <span className="font-montserrat text-[16px] tracking-widest uppercase" style={{ opacity: 0.6 }}>
+                <span className="font-montserrat text-[10px] md:text-xs tracking-widest uppercase" style={{ opacity: 0.6 }}>
                   Photo Coming Soon
                 </span>
               </div>

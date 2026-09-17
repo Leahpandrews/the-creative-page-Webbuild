@@ -77,10 +77,6 @@ module.exports = {
   			display: ['Cormorant SC', 'Georgia', 'serif'],
   			mono: ['var(--font-mono)']
   			},
-  			fontSize: {
-  			'xs': ['1rem', '1rem'],
-  			'sm': ['1rem', '1.25rem']
-  			},
   			keyframes: {
   			'accordion-down': {
   				from: { height: '0' },
