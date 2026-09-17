@@ -22,11 +22,6 @@ export default function CaseStudy({ data, index }) {
         <h3 className="font-heading text-3xl md:text-4xl mb-2" style={{ color: '#2C2C2C' }}>{data.title}</h3>
         <p className="font-heading text-lg italic" style={{ color: data.accent }}>{data.subtitle}</p>
       </div>
-      {data.image && (
-        <div className="mb-8 rounded overflow-hidden img-zoom" style={{ aspectRatio: '16/9' }}>
-          <Image src={data.image} alt={data.title} className="w-full h-full" fittingType="fill" />
-        </div>
-      )}
       <div className="max-w-4xl space-y-6">
         <Section label="The Beginning"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.beginning}</p></Section>
         <Section label="The Opportunity"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.opportunity}</p></Section>
@@ -50,6 +45,11 @@ export default function CaseStudy({ data, index }) {
           <span key={i} className="px-3 py-1.5 rounded text-xs font-montserrat" style={{ backgroundColor: '#EAD6D6', color: '#688288' }}>{s}</span>
         ))}
       </div>
+      {data.image && (
+        <div className="mt-10 rounded overflow-hidden img-zoom" style={{ aspectRatio: '16/9', maxWidth: '320px' }}>
+          <Image src={data.image} alt={data.title} className="w-full h-full" fittingType="fill" />
+        </div>
+      )}
     </motion.div>
   );
 }
