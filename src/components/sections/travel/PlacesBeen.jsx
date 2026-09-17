@@ -10,6 +10,7 @@ const places = [
   { id: 4, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/04f73f849_IMG_1554.png', name: 'Turks and Caicos' },
   { id: 5, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/77651b7a6_IMG_5867.JPG', name: 'Paris, France' },
   { id: 6, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/97e2461a1_IMG_6129.PNG', name: 'Munich, Germany' },
+  { id: 7, image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/80551cae3_IMG_7266.JPG', name: 'Waco, Texas — Magnolia Market' },
 ];
 
 export default function PlacesBeen() {
