@@ -38,7 +38,14 @@ export default function CaseStudy({ data, index }) {
         {data.thinking && (
           <Section label="The Thinking Behind It"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.thinking}</p></Section>
         )}
-        <Section label="The Result"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.result}</p></Section>
+        <Section label="The Result">
+          <p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.result}</p>
+          {data.resultLink && (
+            <p className="font-montserrat text-sm mt-3" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
+              {data.resultLink.label}: <a href={data.resultLink.url} target="_blank" rel="noopener noreferrer" className="hover-underline" style={{ color: data.accent }}>{data.resultLink.url.replace(/^https?:\/\//, '')}</a>
+            </p>
+          )}
+        </Section>
       </div>
       <div className="flex flex-wrap gap-2 mt-8">
         {data.skills.map((s, i) => (
