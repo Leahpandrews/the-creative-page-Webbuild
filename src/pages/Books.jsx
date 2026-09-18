@@ -11,7 +11,7 @@ const books = [
     whoFor: 'Anyone who needs a creative break and a little everyday joy.',
     format: 'Color Your Happy includes 42 single sided coloring pages, a mix of coloring, inspirational quotes and journal pages. The book is available to purchase in soft back and printable pages. Coming soon.',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/04fbc0b29_ChatGPTImageAug26202604_40_13PM2.png',
-    links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=1e94e3f4-0aff-4fd7-b201-06a885f28e2b', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
   },
   {
     title: "Let's Travel",
