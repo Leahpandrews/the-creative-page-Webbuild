@@ -27,7 +27,7 @@ const books = [
     whoFor: 'Makers, hobbyists and creative minds who need a place to track it all.',
     format: 'Coming soon.',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5915d3284_ChatGPTImageSep16202601_44_14PM.png',
-    links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=977a67a0-b6e1-4d0a-9cb6-63ade09dfa00', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
   },
 ];
 
