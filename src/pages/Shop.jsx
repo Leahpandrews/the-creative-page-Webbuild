@@ -9,7 +9,7 @@ export default function Shop() {
         title="Designs for the"
         titleAccent="Things You Love."
         text="Explore original art, digital designs, seamless patterns and creative collections made for decorating, celebrating, gifting and making something uniquely yours."
-        buttons={[{ label: 'Shop Digital Designs', href: 'https://thecreativepagebyla.etsy.com' }, { label: 'Shop Physical Products', href: '#', variant: 'secondary' }]}
+        buttons={[{ label: 'Shop Digital Designs', href: 'https://thecreativepagebyla.etsy.com' }]}
         bg="#EAD6D6"
       />
       <CTASection
@@ -18,6 +18,7 @@ export default function Shop() {
         headingAccent="the Finished Product?"
         text="Shop selected Creative Page designs on apparel, mugs and gifts through TCP Off the Page — made for taking a little creativity beyond the screen and into everyday life."
         buttons={[{ label: 'Shop TCP Off the Page', href: '#' }]}
+        footnote="Coming Soon"
         bg="#EAD6D6"
       />
     </>

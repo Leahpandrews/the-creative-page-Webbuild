@@ -1,7 +1,7 @@
 import Btn from './Btn';
 import useInView from '@/hooks/useInView';
 
-export default function CTASection({ label, heading, headingAccent, text, buttons, bg = '#EAD6D6', dark = false }) {
+export default function CTASection({ label, heading, headingAccent, text, buttons, footnote, bg = '#EAD6D6', dark = false }) {
   const [ref, visible] = useInView(0.2);
   return (
     <section ref={ref} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: bg }}>
@@ -23,6 +23,11 @@ export default function CTASection({ label, heading, headingAccent, text, button
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             {buttons.map((btn, i) => <Btn key={i} {...btn} dark={dark} />)}
           </div>
+        )}
+        {footnote && (
+          <p className="font-montserrat text-sm tracking-[0.3em] uppercase mt-6" style={{ color: dark ? '#D8B46A' : '#688288' }}>
+            {footnote}
+          </p>
         )}
       </div>
     </section>
