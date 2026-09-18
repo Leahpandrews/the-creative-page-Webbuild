@@ -27,7 +27,6 @@ export default function Portfolio() {
   const [activeFilter, setActiveFilter] = useState('All Work');
   const [capRef, capVisible] = useInView(0.1);
   const [beyondRef, beyondVisible] = useInView(0.1);
-  const [credRef, credVisible] = useInView(0.1);
   const filtered = activeFilter === 'All Work' ? caseStudies : caseStudies.filter(cs => cs.categories.includes(activeFilter));
 
   return (
@@ -87,20 +86,6 @@ export default function Portfolio() {
           <div className="flex flex-col sm:flex-row gap-4">
             <Btn label="View My Resume" href="https://media.base44.com/files/public/6a871fb90dda86953672a969/9388452ad_3030ef08a_LPA_FinalResume.pdf" variant="secondary" />
             <Btn label="Connect on LinkedIn" href="https://www.linkedin.com/in/leahpandrews" variant="outline" accent="#688288" />
-          </div>
-        </div>
-      </section>
-      <section ref={credRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
-        <div className="max-w-4xl mx-auto">
-          <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Credentials</span>
-          <h2 className="font-heading text-3xl md:text-5xl mb-8" style={{ color: '#2C2C2C' }}>
-            Learning and <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>Proof.</span>
-          </h2>
-          <div className="p-8 rounded" style={{ backgroundColor: '#FFFFFF', boxShadow: '0 4px 24px rgba(202,150,152,0.06)' }}>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Btn label="View My Resume" href="https://media.base44.com/files/public/6a871fb90dda86953672a969/9388452ad_3030ef08a_LPA_FinalResume.pdf" variant="secondary" />
-              <Btn label="Connect on LinkedIn" href="https://www.linkedin.com/in/leahpandrews" variant="outline" accent="#688288" />
-            </div>
           </div>
         </div>
       </section>
