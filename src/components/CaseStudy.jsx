@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 function Section({ label, children }) {
   return (
     <div>
-      <h4 className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2" style={{ color: '#CA9698' }}>{label}</h4>
+      <h4 className="font-montserrat text-xs tracking-[0.3em] uppercase mb-2" style={{ color: '#3A4A40' }}>{label}</h4>
       {children}
     </div>
   );
