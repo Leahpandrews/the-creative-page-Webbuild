@@ -11,7 +11,7 @@ const books = [
     whoFor: 'Anyone who needs a creative break and a little everyday joy.',
     format: 'Color Your Happy includes 42 single sided coloring pages, a mix of coloring, inspirational quotes and journal pages. The book is available to purchase in soft back and printable pages. Coming soon.',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/04fbc0b29_ChatGPTImageAug26202604_40_13PM2.png',
-    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=1e94e3f4-0aff-4fd7-b201-06a885f28e2b', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=1e94e3f4-0aff-4fd7-b201-06a885f28e2b', variant: 'accent' }],
   },
   {
     title: "Let's Travel",
@@ -19,7 +19,7 @@ const books = [
     whoFor: 'Travelers who want to plan, remember and dream in one keepsake.',
     format: 'Coming soon.',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/a7fc35a28_ChatGPTImageAug26202605_34_53PM1.png',
-    links: [{ label: 'Shop the Book', href: 'https://amzn.to/4xCjJIS', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+    links: [{ label: 'Shop the Book', href: 'https://amzn.to/4xCjJIS', variant: 'accent' }],
   },
   {
     title: 'The Hobby Journal',
@@ -27,7 +27,7 @@ const books = [
     whoFor: 'Makers, hobbyists and creative minds who need a place to track it all.',
     format: 'Coming soon.',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5915d3284_ChatGPTImageSep16202601_44_14PM.png',
-    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=977a67a0-b6e1-4d0a-9cb6-63ade09dfa00', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=977a67a0-b6e1-4d0a-9cb6-63ade09dfa00', variant: 'accent' }],
   },
 ];
 
