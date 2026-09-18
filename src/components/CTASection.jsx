@@ -1,11 +1,12 @@
 import Btn from './Btn';
 import useInView from '@/hooks/useInView';
+import { Image } from '@/components/ui/image';
 
-export default function CTASection({ label, heading, headingAccent, text, buttons, footnote, bg = '#EAD6D6', dark = false }) {
+export default function CTASection({ label, heading, headingAccent, text, buttons, footnote, image, bg = '#EAD6D6', dark = false }) {
   const [ref, visible] = useInView(0.2);
   return (
-    <section ref={ref} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: bg }}>
-      <div className="max-w-3xl mx-auto text-center">
+    <section ref={ref} className="py-24 md:py-32" style={{ backgroundColor: bg }}>
+      <div className="max-w-3xl mx-auto text-center px-6 md:px-12 lg:px-16">
         {label && (
           <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-6" style={{ color: dark ? '#D8B46A' : '#3A4A40' }}>
             {label}
@@ -30,6 +31,11 @@ export default function CTASection({ label, heading, headingAccent, text, button
           </p>
         )}
       </div>
+      {image && (
+        <div className="w-full mt-16">
+          <Image src={image} alt="" className="w-full h-[42vh] md:h-[52vh]" fittingType="fill" />
+        </div>
+      )}
     </section>
   );
 }
