@@ -19,7 +19,7 @@ const books = [
     whoFor: 'Travelers who want to plan, remember and dream in one keepsake.',
     format: 'Coming soon.',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/a7fc35a28_ChatGPTImageAug26202605_34_53PM1.png',
-    links: [{ label: 'Shop the Book', href: '#', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
+    links: [{ label: 'Shop the Book', href: 'https://amzn.to/4xCjJIS', variant: 'accent' }, { label: 'View Inside', href: '#', variant: 'outline' }],
   },
   {
     title: 'The Hobby Journal',
