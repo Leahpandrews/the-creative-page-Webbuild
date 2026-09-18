@@ -18,7 +18,7 @@ export default function Shop() {
           src="https://media.base44.com/images/public/6a871fb90dda86953672a969/b291fee05_Yourparagraphtext1.png"
           alt="Digital printable designs for crafting and all occasions"
           className="w-full h-[42vh] md:h-[52vh]"
-          fittingType="fill"
+          fittingType="fit"
         />
       </div>
       <CTASection

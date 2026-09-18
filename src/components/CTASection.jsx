@@ -33,7 +33,7 @@ export default function CTASection({ label, heading, headingAccent, text, button
       </div>
       {image && (
         <div className="w-full mt-16">
-          <Image src={image} alt="" className="w-full h-[42vh] md:h-[52vh]" fittingType="fill" />
+          <Image src={image} alt="" className="w-full h-[42vh] md:h-[52vh]" fittingType="fit" />
         </div>
       )}
     </section>
