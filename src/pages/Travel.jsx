@@ -90,7 +90,7 @@ export default function Travel() {
               src="https://media.base44.com/images/public/6a871fb90dda86953672a969/660377715_AboutLeahCollage.png"
               alt="Windstar sailing cruise ship in the Caribbean"
               fittingType="fit"
-              className="w-full h-auto"
+              className="w-full h-[40vh] md:h-[55vh] lg:h-[60vh]"
             />
           </motion.div>
         </div>
