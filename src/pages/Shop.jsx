@@ -26,7 +26,6 @@ export default function Shop() {
         heading="Love the Design but Want"
         headingAccent="the Finished Product?"
         text="Shop selected Creative Page designs on apparel, mugs and gifts through TCP Off the Page — made for taking a little creativity beyond the screen and into everyday life."
-        buttons={[{ label: 'Shop TCP Off the Page', href: '#' }]}
         footnote="Coming Soon"
         image="https://media.base44.com/images/public/6a871fb90dda86953672a969/eed046732_Untitled2000x800px.png"
         bg="#EAD6D6"

@@ -13,6 +13,8 @@ import Books from '@/pages/Books';
 import Shop from '@/pages/Shop';
 import Travel from '@/pages/Travel';
 import Contact from '@/pages/Contact';
+import PrivacyPolicy from '@/pages/PrivacyPolicy';
+import TermsConditions from '@/pages/TermsConditions';
 import Layout from '@/components/Layout';
 
 function App() {
@@ -31,6 +33,8 @@ function App() {
               <Route path="/shop" element={<Shop />} />
               <Route path="/travel" element={<Travel />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/terms-conditions" element={<TermsConditions />} />
             </Route>
             <Route path="*" element={<PageNotFound />} />
           </Routes>

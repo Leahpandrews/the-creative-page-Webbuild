@@ -1,5 +1,10 @@
 import { Link } from 'react-router-dom';
 
+const legalLinks = [
+  { label: 'Privacy Policy', path: '/privacy-policy' },
+  { label: 'Terms & Conditions', path: '/terms-conditions' },
+];
+
 const footerNav = [
   { label: 'Home', path: '/' },
   { label: 'About', path: '/about' },
@@ -63,8 +68,11 @@ export default function SiteFooter() {
               © 2026 The Creative Page by LA. All rights reserved.
             </p>
             <div className="flex gap-6">
-              <span className="font-montserrat text-xs" style={{ color: '#BA928B' }}>Privacy Policy</span>
-              <span className="font-montserrat text-xs" style={{ color: '#BA928B' }}>Terms & Conditions</span>
+              {legalLinks.map((link) => (
+                <Link key={link.path} to={link.path} className="font-montserrat text-xs hover-underline" style={{ color: '#BA928B' }}>
+                  {link.label}
+                </Link>
+              ))}
             </div>
           </div>
         </div>
