@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Image } from '@/components/ui/image';
 
 const timeline = [
   {
@@ -91,6 +92,20 @@ export default function AboutBrandStory({ visible }) {
         <p className="font-heading text-lg italic" style={{ color: '#CA9698' }}>
           Take a look at the brand progression!
         </p>
+      </motion.div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        animate={visible ? { opacity: 1, y: 0 } : {}}
+        transition={{ duration: 0.8, delay: 0.4 }}
+        className="col-span-1 lg:col-span-2 w-full mt-4"
+      >
+        <Image
+          src="https://media.base44.com/images/public/6a871fb90dda86953672a969/f53dcf10a_EFF0D965-038B-4852-B0D0-7983E6F62F2E.png"
+          alt="The Evolution of The Creative Page — brand progression timeline"
+          fittingType="fit"
+          className="w-full h-[60vh] md:h-[75vh] lg:h-[85vh]"
+        />
       </motion.div>
     </div>
   );
