@@ -102,21 +102,15 @@ export default function About() {
         <AboutBrandStory visible={brandVisible} />
       </section>
 
-      <section ref={factsRef} className="py-20 md:py-24 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#CA9698' }}>
-        <div className="max-w-5xl mx-auto">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={factsVisible ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6 }} className="text-center mb-12">
-            <h2 className="font-heading text-3xl md:text-4xl mb-2" style={{ color: '#F6F2F1' }}>Fun <span className="inline-block whitespace-nowrap" style={{ fontStyle: 'italic' }}>Facts.</span></h2>
-            <div className="w-12 h-px mx-auto" style={{ backgroundColor: '#D8B46A' }} />
-          </motion.div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4">
-            {funFacts.map((fact, i) => (
-              <motion.div key={i} initial={{ opacity: 0, y: 10 }} animate={factsVisible ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.4, delay: i * 0.05 }} className="flex items-start gap-3">
-                <span className="mt-2 w-1.5 h-1.5 flex-shrink-0" style={{ backgroundColor: '#D8B46A' }} />
-                <span className="font-montserrat text-sm" style={{ color: '#F6F2F1', lineHeight: '1.7' }}>{fact}</span>
-              </motion.div>
-            ))}
-          </div>
-        </div>
+      <section ref={factsRef} className="py-20 md:py-24 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
+        <motion.div initial={{ opacity: 0, y: 20 }} animate={factsVisible ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6 }} className="max-w-6xl mx-auto">
+          <Image
+            src="https://media.base44.com/images/public/6a871fb90dda86953672a969/c17082cbd_AboutLeahCollage.png"
+            alt="Get to know the real Leah — a collage of fun facts, photos and doodles"
+            fittingType="fit"
+            className="w-full h-[70vh] md:h-[85vh] lg:h-[95vh]"
+          />
+        </motion.div>
       </section>
 
       <section ref={bringRef} className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#F6F2F1' }}>
