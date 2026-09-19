@@ -5,6 +5,7 @@ import TravelStory from '@/components/sections/travel/TravelStory';
 import BookTravel from '@/components/sections/travel/BookTravel';
 import { motion } from 'framer-motion';
 import useInView from '@/hooks/useInView';
+import { Image } from '@/components/ui/image';
 
 const waysToHelp = [
   'Destination and accommodation research',
@@ -84,9 +85,14 @@ export default function Travel() {
           <motion.p initial={{ opacity: 0 }} animate={caseVisible ? { opacity: 1 } : {}} transition={{ duration: 0.6 }} className="font-montserrat text-base mb-6" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
             A custom group itinerary bringing cruise details, pre-trip accommodations, flights, excursions, recommendations and important documents together in one clear, shareable resource.
           </motion.p>
-          <p className="font-montserrat text-sm italic" style={{ color: '#BA928B' }}>
-            [LEAH TO ADD: Replace all traveler names, booking numbers, QR codes and private links before publishing sample pages. Add approved trip photos only if permitted.]
-          </p>
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={caseVisible ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6 }} className="w-full mt-4">
+            <Image
+              src="https://media.base44.com/images/public/6a871fb90dda86953672a969/660377715_AboutLeahCollage.png"
+              alt="Windstar sailing cruise ship in the Caribbean"
+              fittingType="fit"
+              className="w-full h-auto"
+            />
+          </motion.div>
         </div>
       </section>
 
