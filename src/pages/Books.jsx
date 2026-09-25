@@ -27,7 +27,7 @@ const books = [
     whoFor: 'Makers, hobbyists and creative minds who need a place to track it all.',
     format: 'The Hobby Journal is a soft cover journal with project snapshots, expense tracking, creative bucket lists, supply inventories and reflection pages. Available now in soft cover and as printable pages.',
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/5915d3284_ChatGPTImageSep16202601_44_14PM.png',
-    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=977a67a0-b6e1-4d0a-9cb6-63ade09dfa00', variant: 'accent' }],
+    links: [{ label: 'Shop the Book', href: 'https://svc.lulu.com/?items=977a67a0-b6e1-4d0a-9cb6-63ade09dfa00', variant: 'accent' }, { label: 'Check Out the Inside', to: '/books/the-hobby-journal', variant: 'outline', accent: '#7D8A74' }],
   },
 ];
 

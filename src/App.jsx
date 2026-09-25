@@ -12,6 +12,7 @@ import Portfolio from '@/pages/Portfolio';
 import Books from '@/pages/Books';
 import ColorYourHappy from '@/pages/books/ColorYourHappy';
 import LetsTravel from '@/pages/books/LetsTravel';
+import HobbyJournal from '@/pages/books/HobbyJournal';
 import Shop from '@/pages/Shop';
 import Travel from '@/pages/Travel';
 import Contact from '@/pages/Contact';
@@ -34,6 +35,7 @@ function App() {
               <Route path="/books" element={<Books />} />
               <Route path="/books/color-your-happy" element={<ColorYourHappy />} />
               <Route path="/books/lets-travel" element={<LetsTravel />} />
+              <Route path="/books/the-hobby-journal" element={<HobbyJournal />} />
               <Route path="/shop" element={<Shop />} />
               <Route path="/travel" element={<Travel />} />
               <Route path="/contact" element={<Contact />} />
