@@ -19,7 +19,7 @@ const books = [
     whoFor: 'Travelers who want to plan, remember and dream in one keepsake.',
     format: "Let's Travel is a hardcover journal and planner with trip planning, budgeting, checklists, bucket lists, journaling and coloring pages — enough room to plan 15 vacations. Available now in hardcover.",
     image: 'https://media.base44.com/images/public/6a871fb90dda86953672a969/a7fc35a28_ChatGPTImageAug26202605_34_53PM1.png',
-    links: [{ label: 'Shop the Book', href: 'https://amzn.to/4xCjJIS', variant: 'accent' }],
+    links: [{ label: 'Shop the Book', href: 'https://amzn.to/4xCjJIS', variant: 'accent' }, { label: 'Check Out the Inside', to: '/books/lets-travel', variant: 'outline', accent: '#688288' }],
   },
   {
     title: 'The Hobby Journal',
