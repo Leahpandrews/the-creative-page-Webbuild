@@ -78,8 +78,8 @@ export default function ColorYourHappy() {
             </h2>
           </div>
           <div className="space-y-10">
-            <Image src={SCENE_IMAGE} alt="Color Your Happy interior coloring pages on a wooden surface with colored pencils" className="w-full rounded" fittingType="fit" />
-            <Image src={COLLAGE_IMAGE} alt="Color Your Happy cover, interior spreads, spine, and back cover collage" className="w-full rounded" fittingType="fit" />
+            <img src={SCENE_IMAGE} alt="Color Your Happy interior coloring pages on a wooden surface with colored pencils" className="w-full h-auto rounded block" />
+            <img src={COLLAGE_IMAGE} alt="Color Your Happy cover, interior spreads, spine, and back cover collage" className="w-full h-auto rounded block" />
           </div>
         </div>
       </section>
