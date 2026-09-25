@@ -51,6 +51,20 @@ export default function Books() {
           ))}
         </div>
       </section>
+
+      {/* Coming Soon */}
+      <section className="py-24 md:py-32 px-6 md:px-12 lg:px-16" style={{ backgroundColor: '#EAD6D6' }}>
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-12">
+            <span className="font-montserrat text-[16px] tracking-[0.4em] uppercase block mb-4" style={{ color: '#3A4A40' }}>Coming Soon</span>
+            <h2 className="font-heading text-3xl md:text-5xl" style={{ color: '#2C2C2C' }}>
+              New Books Coming to <span className="inline-block whitespace-nowrap" style={{ color: '#CA9698', fontStyle: 'italic' }}>The Creative Page.</span>
+            </h2>
+          </div>
+          <img src="https://media.base44.com/images/public/6a871fb90dda86953672a969/88fbed6c7_ChatGPTImageSep25202612_37_10PM.png" alt="The Creative Home Café — a new coffee recipe book coming soon, with cover, recipe spreads, and interior pages" className="w-full h-auto rounded block mx-auto" style={{ boxShadow: '0 12px 40px rgba(202,150,152,0.15)' }} />
+        </div>
+      </section>
+
       <CTASection
         heading="New ideas are always finding their way"
         headingAccent="onto the page."
