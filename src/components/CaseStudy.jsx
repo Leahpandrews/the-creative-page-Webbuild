@@ -23,25 +23,25 @@ export default function CaseStudy({ data, index }) {
         <p className="font-heading text-lg italic" style={{ color: data.accent }}>{data.subtitle}</p>
       </div>
       <div className="max-w-4xl space-y-6">
-        <Section label="The Beginning"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.beginning}</p></Section>
-        <Section label="The Opportunity"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.opportunity}</p></Section>
-        <Section label="My Role"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.role}</p></Section>
+        <Section label="The Beginning"><p className="font-montserrat text-sm" style={{ color: '#3D3D3D', lineHeight: '1.8' }}>{data.beginning}</p></Section>
+        <Section label="The Opportunity"><p className="font-montserrat text-sm" style={{ color: '#3D3D3D', lineHeight: '1.8' }}>{data.opportunity}</p></Section>
+        <Section label="My Role"><p className="font-montserrat text-sm" style={{ color: '#3D3D3D', lineHeight: '1.8' }}>{data.role}</p></Section>
         <Section label="What I Created">
           <ul className="space-y-1.5">
             {data.created.map((c, i) => (
-              <li key={i} className="font-montserrat text-sm flex gap-2" style={{ color: '#5E5E5E' }}>
+              <li key={i} className="font-montserrat text-sm flex gap-2" style={{ color: '#3D3D3D' }}>
                 <span style={{ color: data.accent }}>•</span> {c}
               </li>
             ))}
           </ul>
         </Section>
         {data.thinking && (
-          <Section label="The Thinking Behind It"><p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.thinking}</p></Section>
+          <Section label="The Thinking Behind It"><p className="font-montserrat text-sm" style={{ color: '#3D3D3D', lineHeight: '1.8' }}>{data.thinking}</p></Section>
         )}
         <Section label="The Result">
-          <p className="font-montserrat text-sm" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>{data.result}</p>
+          <p className="font-montserrat text-sm" style={{ color: '#3D3D3D', lineHeight: '1.8' }}>{data.result}</p>
           {data.resultLink && (
-            <p className="font-montserrat text-sm mt-3" style={{ color: '#5E5E5E', lineHeight: '1.8' }}>
+            <p className="font-montserrat text-sm mt-3" style={{ color: '#3D3D3D', lineHeight: '1.8' }}>
               {data.resultLink.label}: <a href={data.resultLink.url} target="_blank" rel="noopener noreferrer" className="hover-underline" style={{ color: data.accent }}>{data.resultLink.url.replace(/^https?:\/\//, '')}</a>
             </p>
           )}
