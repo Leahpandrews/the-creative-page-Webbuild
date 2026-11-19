@@ -1,4 +1,4 @@
-# Base44 Project
+# The Creative Page Website Buildout with Base44
 
 Use this repository to run and edit the app locally, then publish changes back through Base44.
 
