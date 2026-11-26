@@ -14,6 +14,7 @@ import ColorYourHappy from '@/pages/books/ColorYourHappy';
 import LetsTravel from '@/pages/books/LetsTravel';
 import HobbyJournal from '@/pages/books/HobbyJournal';
 import Shop from '@/pages/Shop';
+import ComplimentaryCollection from '@/pages/ComplimentaryCollection';
 import Travel from '@/pages/Travel';
 import Contact from '@/pages/Contact';
 import PrivacyPolicy from '@/pages/PrivacyPolicy';
@@ -37,6 +38,7 @@ function App() {
               <Route path="/books/lets-travel" element={<LetsTravel />} />
               <Route path="/books/the-hobby-journal" element={<HobbyJournal />} />
               <Route path="/shop" element={<Shop />} />
+              <Route path="/complimentary-collection" element={<ComplimentaryCollection />} />
               <Route path="/travel" element={<Travel />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />

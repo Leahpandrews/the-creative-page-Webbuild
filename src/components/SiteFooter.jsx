@@ -12,6 +12,7 @@ const footerNav = [
   { label: 'Work With Me', path: '/work-with-me' },
   { label: 'Books', path: '/books' },
   { label: 'Shop Digital Designs', path: '/shop' },
+  { label: 'The Complimentary Collection', path: '/complimentary-collection' },
   { label: 'Travel', path: '/travel' },
   { label: 'Contact', path: '/contact' },
 ];

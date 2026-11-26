@@ -9,6 +9,7 @@ const navLinks = [
   { label: 'Work With Me', path: '/work-with-me' },
   { label: 'Books', path: '/books' },
   { label: 'Shop', path: '/shop' },
+  { label: 'Free Downloads', path: '/complimentary-collection' },
   { label: 'Travel', path: '/travel' },
   { label: 'Contact', path: '/contact' },
 ];
@@ -44,7 +45,7 @@ export default function SiteHeader() {
             className="h-12 w-12 md:h-14 md:w-14 rounded-full object-cover"
           />
         </Link>
-        <nav className="hidden lg:flex items-center gap-6">
+        <nav className="hidden xl:flex items-center gap-6">
           {navLinks.map((link) => (
             <Link
               key={link.path}
@@ -64,13 +65,13 @@ export default function SiteHeader() {
           >
             Start a Project
           </button>
-          <button onClick={() => setMenuOpen(!menuOpen)} className="lg:hidden" style={{ color: '#2C2C2C' }}>
+          <button onClick={() => setMenuOpen(!menuOpen)} className="xl:hidden" style={{ color: '#2C2C2C' }}>
             {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
       </div>
       {menuOpen && (
-        <div className="lg:hidden px-6 pb-6" style={{ backgroundColor: 'rgba(246,242,241,0.98)' }}>
+        <div className="xl:hidden px-6 pb-6" style={{ backgroundColor: 'rgba(246,242,241,0.98)' }}>
           <div className="flex flex-col gap-4 pt-4">
             {navLinks.map((link) => (
               <Link
