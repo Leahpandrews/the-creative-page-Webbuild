@@ -9,7 +9,7 @@ const navLinks = [
   { label: 'Work With Me', path: '/work-with-me' },
   { label: 'Books', path: '/books' },
   { label: 'Shop', path: '/shop' },
-  { label: 'Free Downloads', path: '/complimentary-collection' },
+  { label: 'The Complimentary Collection', path: '/complimentary-collection' },
   { label: 'Travel', path: '/travel' },
   { label: 'Contact', path: '/contact' },
 ];
@@ -45,7 +45,7 @@ export default function SiteHeader() {
             className="h-12 w-12 md:h-14 md:w-14 rounded-full object-cover"
           />
         </Link>
-        <nav className="hidden xl:flex items-center gap-6">
+        <nav className="hidden xl:flex items-center gap-4 2xl:gap-6">
           {navLinks.map((link) => (
             <Link
               key={link.path}
