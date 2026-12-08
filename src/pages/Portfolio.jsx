@@ -86,6 +86,7 @@ export default function Portfolio() {
           <div className="flex flex-col sm:flex-row gap-4">
             <Btn label="View My Resume" href="https://media.base44.com/files/public/6a871fb90dda86953672a969/c44f25cf3_FinalLPAResume2026.pdf" variant="secondary" />
             <Btn label="Connect on LinkedIn" href="https://www.linkedin.com/in/leahpandrews" variant="outline" accent="#688288" />
+            <Btn label="Connect on GitHub" href="https://github.com/Leahpandrews" variant="outline" accent="#688288" />
           </div>
         </div>
       </section>

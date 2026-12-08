@@ -19,6 +19,7 @@ const footerNav = [
 
 const socialLinks = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/leahpandrews' },
+  { label: 'GitHub', href: 'https://github.com/Leahpandrews' },
   { label: 'Pinterest', href: 'https://www.pinterest.com/thecreativepagebyla/' },
   { label: 'Instagram', href: 'https://www.instagram.com/thecreativepagebyla/' },
   { label: 'Etsy', href: 'https://thecreativepagebyla.etsy.com' },
